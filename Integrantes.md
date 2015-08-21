@@ -44,9 +44,9 @@
  <tr>
   <td>
   <ul>
-    <li>R1</li>
-    <li>R2</li>
-    <li>R3</li>
+    <li>Velar por la calidad de los activos de la línea</li>
+    <li>Definir los esquemas de pruebas de los activos individuales</li>
+    <li>Utilizar las habilidades y capacidades de los integrantes del grupo en la participación de estas actividades</li>
   </ul>
   </td>
  </tr>
