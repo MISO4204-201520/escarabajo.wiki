@@ -1,5 +1,5 @@
  <h1>Metodología</h1>
-<table width="100%">
+<table style="width:100%">
  <tr>
   <td><b>Metodología</b></td>
  </tr>
