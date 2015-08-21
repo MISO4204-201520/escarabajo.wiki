@@ -26,7 +26,7 @@
   <td><b>Deisy Johana Díaz Pérez<b></td>
  </tr>
  <tr>
-  <td rowspan="5"><img src="https://avatars2.githubusercontent.com/u/11135154?v=3&s=460"></td>
+  <td rowspan="5"><img src="https://avatars2.githubusercontent.com/u/11135154?v=3&s=460" width="200px" heigth="200px"></td>
   <td>Perfil</td>
  </tr>
  <tr>
