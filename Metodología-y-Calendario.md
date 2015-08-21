@@ -2,10 +2,8 @@
 <table>
  <tr>
   <td><b>Metodología</b></td>
-  <td></td>
  </tr>
  <tr>
   <td><b>Calendario</b></td>
-  <td></td>
  </tr>
 </table>
