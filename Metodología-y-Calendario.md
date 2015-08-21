@@ -1,7 +1,7 @@
  <h1>Metodología</h1>
-<table width="100%">
+<table>
  <tr>
-  <td><b>Metodología</b></td>
+  <td width="100%"><b>Metodología</b></td>
  </tr>
  <tr>
   <td></td>
