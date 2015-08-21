@@ -17,11 +17,11 @@
  <tr>
  <tr>
   <td>
-   <ul>
-     <li>Coffee</li>
-     <li>Tea</li>
-     <li>Milk</li>
-   </ul>
+  <ul>
+    <li>R1</li>
+    <li>R2</li>
+    <li>R3</li>
+  </ul>
   </td>
  </tr>
 </table>
@@ -43,11 +43,11 @@
  <tr>
  <tr>
   <td>
-   <ul>
-     <li>Coffee</li>
-     <li>Tea</li>
-     <li>Milk</li>
-   </ul>
+  <ul>
+    <li>R1</li>
+    <li>R2</li>
+    <li>R3</li>
+  </ul>
   </td>
  </tr>
 </table>
@@ -70,9 +70,9 @@
  <tr>
   <td>
   <ul>
-    <li>Coffee</li>
-    <li>Tea</li>
-    <li>Milk</li>
+    <li>R1</li>
+    <li>R2</li>
+    <li>R3</li>
   </ul>
  </td>
  </tr>
