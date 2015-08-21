@@ -10,7 +10,7 @@
   <td>Perfil</td>
  </tr>
  <tr>
-    <td width="75%">Ingeniero de Sistemas de la Universidad El Bosque y Especialista en Construcción de Software de la Universidad de los Andes. Actualmente trabajo en Asesoftware, donde me desempeño como Analista de Sistemas, ejecutando labores de construcción y mantenimiento de aplicaciones desarrolladas con Java EE, PL/SQL y Oracle Service Bus. Anteriormente laboraba en el Banco de la República, donde realizaba migraciones de bases de datos Oracle y mantenimiento de aplicaciones Java SE. Fanático de la Astronomía.</td>
+    <td width="75%"><p align="justify">Ingeniero de Sistemas de la Universidad El Bosque y Especialista en Construcción de Software de la Universidad de los Andes. Actualmente trabajo en Asesoftware, donde me desempeño como Analista de Sistemas, ejecutando labores de construcción y mantenimiento de aplicaciones desarrolladas con Java EE, PL/SQL y Oracle Service Bus. Anteriormente laboraba en el Banco de la República, donde realizaba migraciones de bases de datos Oracle y mantenimiento de aplicaciones Java SE. Fanático de la Astronomía.</p></td>
  </tr>
  <tr>
   <td>Responsabilidades</td>
