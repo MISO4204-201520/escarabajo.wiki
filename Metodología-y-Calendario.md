@@ -1,4 +1,3 @@
-<h1>Metodología y Calendario</h1>
 <h2>Metodología</h2>
 
 <h2>Calendario</h2>
