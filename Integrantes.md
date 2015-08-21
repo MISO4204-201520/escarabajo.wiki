@@ -16,10 +16,16 @@
   <td>Responsabilidades</td>
  <tr>
  <tr>
-  <td></td>
+  <td>
+   <ul>
+     <li>Coffee</li>
+     <li>Tea</li>
+     <li>Milk</li>
+   </ul>
+  </td>
  </tr>
 </table>
-</br>
+<br/>
 <table>
  <tr>
   <td><b>Líder del desarrollo de activos</b></td>
@@ -30,12 +36,45 @@
   <td>Perfil</td>
  </tr>
  <tr>
-    <td width="75%">Ingeniera de Sistemas y Computación de la universidad Pedagógica y Tecnológica de Colombia sede Tunja. Actualmente trabajo como asistente en la universidad de los Andes en el proyecto de investigación: Smart Town, que es un proyecto educativo que se realiza en convenio con la Gobernación de Cundinamarca.  Anterior a este proyecto me desempeñé por 4 años como desarrolladora de software .NET, participando en proyectos para empresas como: Pfizer, 4-72, Claro (Telmex).</td>
+    <td width="75%"><p align="justify">Ingeniera de Sistemas y Computación de la universidad Pedagógica y Tecnológica de Colombia sede Tunja. Actualmente trabajo como asistente en la universidad de los Andes en el proyecto de investigación: Smart Town, que es un proyecto educativo que se realiza en convenio con la Gobernación de Cundinamarca.  Anterior a este proyecto me desempeñé por 4 años como desarrolladora de software .NET, participando en proyectos para empresas como: Pfizer, 4-72, Claro (Telmex).</p></td>
  </tr>
  <tr>
   <td>Responsabilidades</td>
  <tr>
  <tr>
-  <td></td>
+  <td>
+   <ul>
+     <li>Coffee</li>
+     <li>Tea</li>
+     <li>Milk</li>
+   </ul>
+  </td>
  </tr>
 </table>
+<br/>
+<table>
+ <tr>
+  <td><b>Líder del desarrollo de productos</b></td>
+  <td><b>Diego Andres Salinas Santiago<b></td>
+ </tr>
+ <tr>
+  <td rowspan="5"><img src="https://avatars0.githubusercontent.com/u/13775466?v=3&s=460"></td>
+  <td>Perfil</td>
+ </tr>
+ <tr>
+    <td width="75%"><p align="justify">Ingeniero de sistemas y computación de la Universidad de los Andes con opción en lengua y cultura portuguesa. Actualmente, trabajo como Asistente graduado en la misma universidad administrando las páginas web del departamento de sistemas y realizando desarrollos externos. Paralelo al trabajo realizo la Maestría en Arquitectura de Tecnologías de Información (MATI) junto con la Maestría en Ingeniería de Software (MISO). Tengo alrededor de 2 años de experiencia trabajando en proyectos Java, desarrollo móvil en Android (Windows 8 solo 6 meses) y alrededor de un año en desarrollo web usando Ruby on Ralis, PHP y los CMS Joomla/Wordpress.</p></td>
+ </tr>
+ <tr>
+  <td>Responsabilidades</td>
+ <tr>
+ <tr>
+  <td>
+  <ul>
+    <li>Coffee</li>
+    <li>Tea</li>
+    <li>Milk</li>
+  </ul>
+ </td>
+ </tr>
+</table>
+<br/>
