@@ -70,9 +70,9 @@
  <tr>
   <td>
   <ul>
-    <li>R1</li>
-    <li>R2</li>
-    <li>R3</li>
+    <li>Velar por la máxima reutilización de artefactos de la línea.</li>
+    <li>Identificar problemas con la reutilización de los artefactos.</li>
+    <li>Velar por el adecuado uso de las herramientas de gestion del proyecto y seguimiento de la metodologia.</li>
   </ul>
  </td>
  </tr>
