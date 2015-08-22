@@ -84,7 +84,7 @@
   <td><b>Martin Edgar Albarracin<b></td>
  </tr>
  <tr>
-  <td rowspan="5"></td>
+  <td rowspan="5">![](https://github.com/MartinAlbarracin)</td>
   <td>Perfil</td>
  </tr>
  <tr>
