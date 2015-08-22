@@ -122,7 +122,7 @@
  <tr>
   <td>
   <ul>
-    <li>Gestionar los requisitos no funcionales y definir la Arquitectura que se adapte a la línea de productos.</li>
+    <li>Gestionar los requisitos no funcionales y definir la arquitectura de la línea de productos.</li>
     <li>Asegurar la calidad de los productos que produce la línea por medio de la implantación de estándares de arquitectura y codificación.</li>
     <li>Definir las tecnologías y entornos de desarrollo que se van a utilizar para la creación de los productos de la línea.</li>
   </ul>
