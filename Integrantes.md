@@ -103,3 +103,29 @@
   </td>
  </tr>
 </table>
+<br/>
+<table>
+ <tr>
+  <td><b>Líder de Arquitectura</b></td>
+  <td><b>Juan Manuel Soto Valencia<b></td>
+ </tr>
+ <tr>
+  <td rowspan="5"><img width="200px" src="https://avatars0.githubusercontent.com/u/13775466?v=3&s=460"></td>
+  <td>Perfil</td>
+ </tr>
+ <tr>
+    <td width="75%"><p align="justify">Soy Ingeniero Electrónico de la Universidad de los Andes y actualmente estoy estudiando una Maestría de Ingeniería de Software en la misma universidad. En un comienzo trabajé en proyectos de investigación de integración de plataformas hardware con software (Android, atmel). Actualmente trabajo en Asesoftware donde he me he desempeñado en proyectos web java, de modelamiento (MDA) y de aplicaciones móviles (Android, Jquery mobile).</p></td>
+ </tr>
+ <tr>
+  <td>Responsabilidades</td>
+ <tr>
+ <tr>
+  <td>
+  <ul>
+    <li>Gestionar los requisitos no funcionales y definir la Arquitectura que se adapte a la línea de productos.</li>
+    <li>Asegurar la calidad de los productos que produce la línea por medio de la implantación de estándares de arquitectura y codificación.</li>
+    <li>Definir las tecnologías y entornos de desarrollo que se van a utilizar para la creación de los productos de la línea.</li>
+  </ul>
+ </td>
+ </tr>
+</table>
