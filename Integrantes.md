@@ -78,3 +78,28 @@
  </tr>
 </table>
 <br/>
+<table>
+ <tr>
+  <td><b>Lider de la Administración de la configuración</b></td>
+  <td><b>Martin Edgar Albarracin<b></td>
+ </tr>
+ <tr>
+  <td rowspan="5"><img src=""></td>
+  <td>Perfil</td>
+ </tr>
+ <tr>
+    <td width="75%"><p align="justify">Ingeniero electrónico de la universidad pedagógica y tecnológica de Colombia sede Sogamoso, estudiante de la maestría en ingeniería de software (MISO) en la universidad de los andes , cuenta con 2 años de experiencia en el diseño de aplicaciones web , actualmente trabaja como desarrollador en la pagina web del departamento de ingeniería de sistemas de la universidad de los andes, Bogota-Colombia.</p></td>
+ </tr>
+ <tr>
+  <td>Responsabilidades</td>
+ <tr>
+ <tr>
+  <td>
+  <ul>
+    <li>R1</li>
+    <li>R2</li>
+    <li>R3</li>
+  </ul>
+  </td>
+ </tr>
+</table>
