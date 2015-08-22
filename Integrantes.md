@@ -84,7 +84,7 @@
   <td><b>Martin Edgar Albarracin<b></td>
  </tr>
  <tr>
-  <td rowspan="5"></td>
+  <td rowspan="5"><img height="20" src="https://avatars2.githubusercontent.com/u/11824876?v=3&amp;s=40" width="20" /></td>
   <td>Perfil</td>
  </tr>
  <tr>
