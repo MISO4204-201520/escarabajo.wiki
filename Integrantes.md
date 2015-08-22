@@ -110,7 +110,7 @@
   <td><b>Juan Manuel Soto Valencia<b></td>
  </tr>
  <tr>
-  <td rowspan="5"></td>
+  <td rowspan="5"><img width="200px" src="https://avatars2.githubusercontent.com/u/11417038?v=3&s=460"></td>
   <td>Perfil</td>
  </tr>
  <tr>
