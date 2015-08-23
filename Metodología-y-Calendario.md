@@ -1,7 +1,7 @@
 <h2>Metodología</h2>
 
 <div align="center">
-<img src="https://lh6.googleusercontent.com/NYJIxxMtJeRTUk_rR6RXlntdIxkWLiHctiDTpA204eIdjbdCeDiATAR3_QaGs02LCfYZwxZQjM49CWM=w1280-h563-rw" >
+<img src="https://raw.githubusercontent.com/diegossandres/contenidos-escarabajo/master/scrum-process.jpg" >
 </img>
 </div>
 
