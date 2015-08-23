@@ -18,10 +18,10 @@
  <tr>
   <td>
   <ul>
-    <li>Motivar y mantener un ambiente favorable entre los miembros del equipo</li>
-    <li>Resolver los conflictos que se presenten dentro del equipo</li>
-    <li>Coordinar y facilitar las sesiones y reuniones de trabajo del equipo</li>
-    <li>Liderar la planeación y el seguimiento del proyecto</li>
+    <li>Motivar y mantener un ambiente favorable entre los miembros del equipo.</li>
+    <li>Resolver los conflictos que se presenten dentro del equipo.</li>
+    <li>Coordinar y facilitar las sesiones y reuniones de trabajo del equipo.</li>
+    <li>Liderar la planeación y el seguimiento del proyecto.</li>
   </ul>
   </td>
  </tr>
@@ -45,9 +45,9 @@
  <tr>
   <td>
   <ul>
-    <li>Velar por la calidad de los activos de la línea</li>
-    <li>Definir los esquemas de pruebas de los activos individuales</li>
-    <li>Utilizar las habilidades y capacidades de los integrantes del grupo en la participación de estas actividades</li>
+    <li>Velar por la calidad de los activos de la línea.</li>
+    <li>Definir los esquemas de pruebas de los activos individuales.</li>
+    <li>Utilizar las habilidades y capacidades de los integrantes del grupo en la participación de estas actividades.</li>
   </ul>
   </td>
  </tr>
