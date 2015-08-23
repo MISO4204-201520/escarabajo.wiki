@@ -18,9 +18,10 @@
  <tr>
   <td>
   <ul>
-    <li>R1</li>
-    <li>R2</li>
-    <li>R3</li>
+    <li>Motivar y mantener un ambiente favorable entre los miembros del equipo</li>
+    <li>Resolver los conflictos que se presenten dentro del equipo</li>
+    <li>Coordinar y facilitar las sesiones y reuniones de trabajo del equipo</li>
+    <li>Liderar la planeación y el seguimiento del proyecto</li>
   </ul>
   </td>
  </tr>
