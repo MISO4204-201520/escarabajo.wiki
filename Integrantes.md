@@ -97,7 +97,7 @@
  <tr>
   <td>
   <ul>
-    <li>1. Velar porque el grupo tenga las herramientas y los métodos adecuados para realizar su trabajo</li><li> 2. Velar porque ningún cambio no autorizado es realizado sobre productos “congelados” </li><li> 3. Liderar que los riesgos y los problemas sean registrados en la página del grupo y que se les haga seguimiento.</li> 
+    <li>Velar porque el grupo tenga las herramientas y los métodos adecuados para realizar su trabajo</li><li>Velar porque ningún cambio no autorizado es realizado sobre productos “congelados” </li><li>Liderar que los riesgos y los problemas sean registrados en la página del grupo y que se les haga seguimiento.</li> 
      </ul>
   </td>
  </tr>
