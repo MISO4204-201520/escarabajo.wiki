@@ -571,4 +571,4 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 <img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2009%20-%20Subsistema%20Datos%20Maestro.png">
 
 
-<h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=1661146668&single=true">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
+<h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=1661146668&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
