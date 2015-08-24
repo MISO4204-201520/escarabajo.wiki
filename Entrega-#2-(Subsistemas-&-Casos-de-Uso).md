@@ -526,7 +526,7 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 </table>
 
 <h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2008%20-%20Subsistema%20de%20PQR.jpg">
+<img src="https://drive.google.com/open?id=0B3j2Vg2YqwmMSFRFWHhtNzZ5dW8">
 
 
 <h2>Subsistema de Administración de Datos Maestro</h2>
