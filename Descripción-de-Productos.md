@@ -6,7 +6,7 @@
   <td>hkdsahdkahdjkashk</td>
  </tr>
  <tr>
-  <td>Funcionalidades Principales<td>
+  <td>Funcionalidades Principales</td>
  </tr>
  <tr>
   <td>kjdhsakjdhasjkdhkajsdas</td>
