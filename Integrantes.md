@@ -37,7 +37,7 @@
   <td>Perfil</td>
  </tr>
  <tr>
-    <td width="75%"><p align="justify">Ingeniera de Sistemas y Computación de la universidad Pedagógica y Tecnológica de Colombia sede Tunja. Actualmente trabajo como asistente en la universidad de los Andes en el proyecto de investigación: Smart Town, que es un proyecto educativo que se realiza en convenio con la Gobernación de Cundinamarca.  Anterior a este proyecto me desempeñé por 4 años como desarrolladora de software .NET, participando en proyectos para empresas como: Pfizer, 4-72, Claro (Telmex).</p></td>
+    <td width="75%"><p align="justify">Ingeniera de Sistemas y Computación de la universidad Pedagógica y Tecnológica de Colombia sede Tunja. Actualmente trabajo como asistente en la universidad de los Andes en el proyecto de investigación: Smart Town, que es un proyecto educativo que se realiza en convenio con la Gobernación de Cundinamarca, también soy estudiante de la maestría en Ingeniería de Sistemas y Computación (MISIS) de la misma universidad.  Anterior a este proyecto me desempeñé por 4 años como desarrolladora de software .NET, participando en proyectos para empresas como: Pfizer, 4-72, Claro (Telmex).</p></td>
  </tr>
  <tr>
   <td>Responsabilidades</td>
