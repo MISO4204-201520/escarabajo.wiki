@@ -174,7 +174,7 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
 <img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2002%20-%20Subsistema%20de%20Administracioacuten%20Social.jpg">
 
 
-<h2>Subsistema de Recomendacion</h2>
+<h2>Subsistema de Recomendación</h2>
 
 <table>
  <tr>
@@ -313,71 +313,6 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
 
 
 
-<h2>Subsistema de Administración de Recorridos</h2>
-
-<table>
- <tr>
-   <td colspan="4"><b>Descripción del Subsistema</b></td>
- </tr>
- <tr>
-  <td colspan="4"><p align="justify">Este subsistema le permite a los usuarios organizar recorridos en bicicleta e invitar a un grupo de amigos a participar en este.</p></td>
- </tr>
- <tr>
-   <td colspan="4"><b>Casos de Uso</b></td>
- </tr> 
- <tr>
-  <td>#</td>
-  <td width="20%">Actor</td>
-  <td width="25%">Nombre</td>
-  <td width="55%">Descripción</td>
- </tr>
-<tr>
-  <td>1</td>
-  <td>Usuario móvil o web</td>
-  <td>Programar salida (Kernel)</td>
-  <td><p>El usuario ingresa los datos que describen un recorrido:
-
-Nombre de ruta;
-Inicio - fin;
-Hora;
-Fecha;
-Tipo de ruta: corta, de medio dia, dia completo;
-Los destinos, itinerarios o trayectos a recorrer;
-Medidas a adoptar para preservar el entorno en el que la actividad se realiza;
-Medidas de seguridad previstas.
-
-Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El recorrido puede quedar publico o privado.</p></td>
- </tr>
-<tr>
-  <td>3</td>
-  <td>Usuario móvil o web</td>
-  <td>Seleccionar personas a invitar (Kernel)</td>
-  <td><p>Luego de describir el recorrido, el usuario puede enviar una invitación de participación a otros usuarios que formen parte de su grupo de amigos para que se unan al recorrido.</p></td>
- </tr>
-<tr>
-  <td>5</td>
-  <td>Usuario móvil o web</td>
-  <td>Confirmar asistencia (Kernel)</td>
-  <td><p>Cuando el usuario ha sido invitado a participar en un recorrido, tendrá la opción de confirmar la asistencia, esto permitirá ir revisando las personas que harán parte del recorrido.</p></td>
- </tr>
-<tr>
-  <td>4</td>
-  <td>Otro sistema</td>
-  <td>Enviar notificaciones (Kernel)</td>
-  <td><p>El sistema enviará notificaciones a los usuarios cuando han sido invitados a participar en un recorrido, o cuando el usuario ya ha confirmado su participación y se acerca la fecha de salida.</p></td>
- </tr>
-<tr>
-  <td>6</td>
-  <td>Usuario móvil o web</td>
-  <td>Consultar próximas salidas (Kernel)</td>
-  <td><p>Para todos los usuarios estará disponible la lista rutas que han sido creadas como públicas, en donde tendrán la opción de unirse al recorrido.</p></td>
- </tr>
-</table>
-
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2007%20-%20Subsistema%20de%20Administracioacuten%20de%20recorridos.jpg">
-
-
 <h2>Subsistema de Ubicación Inteligente</h2>
 
 <table>
@@ -466,6 +401,72 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 
 <h3>Diagrama de Caso de Uso</h3>
 <img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2006%20-%20Subsistema%20de%20Ubicacioacuten%20Inteligente.png">
+
+
+<h2>Subsistema de Administración de Recorridos</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify">Este subsistema le permite a los usuarios organizar recorridos en bicicleta e invitar a un grupo de amigos a participar en este.</p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+<tr>
+  <td>1</td>
+  <td>Usuario móvil o web</td>
+  <td>Programar salida (Kernel)</td>
+  <td><p>El usuario ingresa los datos que describen un recorrido:
+
+Nombre de ruta;
+Inicio - fin;
+Hora;
+Fecha;
+Tipo de ruta: corta, de medio dia, dia completo;
+Los destinos, itinerarios o trayectos a recorrer;
+Medidas a adoptar para preservar el entorno en el que la actividad se realiza;
+Medidas de seguridad previstas.
+
+Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El recorrido puede quedar publico o privado.</p></td>
+ </tr>
+<tr>
+  <td>3</td>
+  <td>Usuario móvil o web</td>
+  <td>Seleccionar personas a invitar (Kernel)</td>
+  <td><p>Luego de describir el recorrido, el usuario puede enviar una invitación de participación a otros usuarios que formen parte de su grupo de amigos para que se unan al recorrido.</p></td>
+ </tr>
+<tr>
+  <td>5</td>
+  <td>Usuario móvil o web</td>
+  <td>Confirmar asistencia (Kernel)</td>
+  <td><p>Cuando el usuario ha sido invitado a participar en un recorrido, tendrá la opción de confirmar la asistencia, esto permitirá ir revisando las personas que harán parte del recorrido.</p></td>
+ </tr>
+<tr>
+  <td>4</td>
+  <td>Otro sistema</td>
+  <td>Enviar notificaciones (Kernel)</td>
+  <td><p>El sistema enviará notificaciones a los usuarios cuando han sido invitados a participar en un recorrido, o cuando el usuario ya ha confirmado su participación y se acerca la fecha de salida.</p></td>
+ </tr>
+<tr>
+  <td>6</td>
+  <td>Usuario móvil o web</td>
+  <td>Consultar próximas salidas (Kernel)</td>
+  <td><p>Para todos los usuarios estará disponible la lista rutas que han sido creadas como públicas, en donde tendrán la opción de unirse al recorrido.</p></td>
+ </tr>
+</table>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2007%20-%20Subsistema%20de%20Administracioacuten%20de%20recorridos.jpg">
+
 
 
 <h2>Subsistema de PQR</h2>
