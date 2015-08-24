@@ -229,7 +229,7 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
    <td colspan="4"><b>Descripción del Subsistema</b></td>
  </tr>
  <tr>
-  <td colspan="4"><p align="justify"></p></td>
+  <td colspan="4"><p align="justify">Este subsistema se encarga de la gestión de compra y venta de artículos, ya sea por parte de una persona natural o una persona jurídica; a la vez permitirá a los proveedores llevar el control de sus ventas, así como toda la documentación relacionada con el cierre de una venta.</p></td>
  </tr>
  <tr>
    <td colspan="4"><b>Casos de Uso</b></td>
@@ -485,6 +485,42 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
   <td width="20%">Actor</td>
   <td width="25%">Nombre</td>
   <td width="55%">Descripción</td>
+ </tr>
+<tr>
+  <td>1</td>
+  <td>Usuario móvil o web</td>
+  <td>Envío de queja (Optional)</td>
+  <td><p>Enviar queja ante la insatisfacción de la conducta de un servidor</p></td>
+ </tr>
+<tr>
+  <td>2</td>
+  <td>Usuario móvil o web</td>
+  <td>Envío de petición (Optional)</td>
+  <td><p>Enviar solicitud cuando se requiere que se haga modificación a las condiciones del contrato establecido</p></td>
+ </tr>
+<tr>
+  <td>3</td>
+  <td>Usuario móvil o web</td>
+  <td>Envío de Recurso (Optional)</td>
+  <td><p>Enviar de queja ante la inconformidad con los servicios prestados</p></td>
+ </tr>
+<tr>
+  <td>4</td>
+  <td>Administrador del sistema</td>
+  <td>Registrar petición queja o recurso (Kernel)</td>
+  <td><p>Registro de petición hecha por un usuario en las diferentes plataformas</p></td>
+ </tr>
+<tr>
+  <td>5</td>
+  <td>Administrador del sistema</td>
+  <td>Envío de respuesta ante petición, queja o recurso (Kernel)</td>
+  <td><p>Análisis de la queja realizada y respuesta ante dicha queja</p></td>
+ </tr>
+<tr>
+  <td>6</td>
+  <td>Administrador del sistema</td>
+  <td>Modificar estado de petición, queja o recurso (Kernel)</td>
+  <td><p>Modificar el estado de la queja de pendiente a resuelta</p></td>
  </tr>
 </table>
 
