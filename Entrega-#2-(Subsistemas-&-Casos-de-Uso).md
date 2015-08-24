@@ -74,7 +74,7 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
 </table>
 
 
-<h3>Caso de Uso</h3>
+<h3>Diagrama de Caso de Uso</h3>
 <img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2001%20-%20Subsistema%20de%20Seguridad%20.png">
 
 
@@ -170,5 +170,323 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
  </tr>
 </table>
 
-<h3>Caso de Uso</h3>
+<h3>Diagrama de Caso de Uso</h3>
 <img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2002%20-%20Subsistema%20de%20Administracioacuten%20Social.jpg">
+
+
+<h2>Subsistema de Recomendacion</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify">Este subsistema proporciona a los usuarios (Web o móvil) una serie de sugerencias personalizadas sobre proveedores, productos o servicios, por medio del procesamiento de datos sobre: calificaciones que se han realizado a proveedores o artículos, comentarios e información de perfil de los usuarios, con lo que se logra encontrar un subconjunto de ítems que pueden resultar de interés para el usuario.</p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+<tr>
+  <td>1</td>
+  <td>Usuario móvil o web</td>
+  <td>Calificar artículo (Kernel) - Agregar comentario artículo (Optional)</td>
+  <td><p>Luego de realizar una compra (subsistema venta/compra) el usuario puede dar una valoración entre 0 y 5 al producto, e ingresar un comentario que describa su opinión sobre el mismo.</p></td>
+ </tr>
+<tr>
+  <td>2</td>
+  <td>Usuario móvil o web</td>
+  <td>Calificar proveedor (Kernel) - Agregar comentario proveedor (Optional)</td>
+  <td><p>Luego de realizar una compra (subsistema venta/compra) el usuario puede dar una valoración entre 0 y 5 al proveedor, e ingresar un comentario que describa su opinión sobre el mismo.</p></td>
+ </tr>
+<tr>
+  <td>3</td>
+  <td>Otro subsistema</td>
+  <td>Procesar algoritmos de recomendación (Kernel)</td>
+  <td><p>Cada periodo de tiempo se ejecutará una tarea para el procesamiento de datos (comentarios, valoraciones, perfil de usuario), que permita establecer grupos de usuarios con las mismas preferencias, con lo que se realizarán recomendaciones a cada usuario de acuerdo a sus gustos.</p></td>
+ </tr>
+<tr>
+  <td>4</td>
+  <td>Usuario móvil o web</td>
+  <td>Consultar recomendaciones (Kernel)</td>
+  <td><p>Cuando el usuario ingresa a la aplicación podrá observar la lista de productos que según su preferencias pueden ser de interés.</p></td>
+ </tr>
+</table>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2003%20-%20Subsistema%20de%20Recomendaciones.jpg">
+
+
+<h2>Subsistema de Compra/Venta</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify"></p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+</table>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2004%20-%20Subsistema%20de%20Compra-Venta.jpg">
+
+
+<h2>Subsistema de Noticias</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify">Este subsistema se encarga de presentar las noticias del mundo del ciclismo a los usuarios de la aplicación dándole la opción de filtrarlas. También proporciona  al administrador del sistema la posibilidad de administrar las noticias que se presentan a los usuarios y definir los servicios proveedores de noticias.</p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+<tr>
+  <td>1</td>
+  <td>Usuario móvil o web, Otros subsistemas</td>
+  <td>Consultar últimas noticias (Kernel)</td>
+  <td><p>El usuario o otros subsistemas podrán consultar las últimas noticias del mundo del ciclismo.</p></td>
+ </tr>
+<tr>
+  <td>2</td>
+  <td>Usuario móvil o web</td>
+  <td>Consultar noticia (Optional)</td>
+  <td><p>El usuario podrá realizar una búsqueda específica de noticias filtrando por nombre, fecha y/o país.</p></td>
+ </tr>
+<tr>
+  <td>3</td>
+  <td>Administrador del sistema</td>
+  <td>Administrar noticias (Kernel) - Priorizar noticia (Optional)</td>
+  <td><p>El administrador del sistema podrá priorizar las noticias que sean consultadas de servicios proveedores de noticias. Esta priorización podrá ser utilizada para definir el orden en el que aparecen las noticias.</p></td>
+ </tr>
+<tr>
+  <td>4</td>
+  <td>Administrador del sistema</td>
+  <td>Administrar noticias (Kernel) - Publicar noticia (Kernel)</td>
+  <td><p>El administrador del sistema podrá definir si una noticia consultada de los servicios proveedores de noticias es publicada para que la vean los usuarios de la aplicación.</p></td>
+ </tr>
+<tr>
+  <td>5</td>
+  <td>Administrador del sistema</td>
+  <td>Administrar noticias (Kernel) - Editar noticia (Kernel)</td>
+  <td><p>El administrador podrá editar una noticia que haya sido consultada por medio de los servicios proveedores de noticias.</p></td>
+ </tr>
+<tr>
+  <td>6</td>
+  <td>Administrador del sistema</td>
+  <td>Administrar noticias (Kernel) - Eliminar noticia (Kernel)</td>
+  <td><p>El administrador del sistema podrá eliminar un noticia para que ya no pueda ser ni editada ni visualizada por los usuarios.</p></td>
+ </tr>
+<tr>
+  <td>7</td>
+  <td>Administrador del sistema</td>
+  <td>Administrar noticias (Kernel) - Conectar con proveedor de noticias (Kernel)</td>
+  <td><p>El administrador del sistema podrá definir cuales son los servicios proveedores de noticias de la aplicación.</p></td>
+ </tr>
+</table>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2005%20-%20Subsistema%20de%20Noticias.jpg">
+
+
+
+<h2>Subsistema de Administración de Recorridos</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify">Este subsistema le permite a los usuarios organizar recorridos en bicicleta e invitar a un grupo de amigos a participar en este.</p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+<tr>
+  <td>1</td>
+  <td>Usuario móvil o web</td>
+  <td>Programar salida (Kernel)</td>
+  <td><p>El usuario ingresa los datos que describen un recorrido:
+
+Nombre de ruta;
+Inicio - fin;
+Hora;
+Fecha;
+Tipo de ruta: corta, de medio dia, dia completo;
+Los destinos, itinerarios o trayectos a recorrer;
+Medidas a adoptar para preservar el entorno en el que la actividad se realiza;
+Medidas de seguridad previstas.
+
+Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El recorrido puede quedar publico o privado.</p></td>
+ </tr>
+<tr>
+  <td>3</td>
+  <td>Usuario móvil o web</td>
+  <td>Seleccionar personas a invitar (Kernel)</td>
+  <td><p>Luego de describir el recorrido, el usuario puede enviar una invitación de participación a otros usuarios que formen parte de su grupo de amigos para que se unan al recorrido.</p></td>
+ </tr>
+<tr>
+  <td>5</td>
+  <td>Usuario móvil o web</td>
+  <td>Confirmar asistencia (Kernel)</td>
+  <td><p>Cuando el usuario ha sido invitado a participar en un recorrido, tendrá la opción de confirmar la asistencia, esto permitirá ir revisando las personas que harán parte del recorrido.</p></td>
+ </tr>
+<tr>
+  <td>4</td>
+  <td>Otro sistema</td>
+  <td>Enviar notificaciones (Kernel)</td>
+  <td><p>El sistema enviará notificaciones a los usuarios cuando han sido invitados a participar en un recorrido, o cuando el usuario ya ha confirmado su participación y se acerca la fecha de salida.</p></td>
+ </tr>
+<tr>
+  <td>6</td>
+  <td>Usuario móvil o web</td>
+  <td>Consultar próximas salidas (Kernel)</td>
+  <td><p>Para todos los usuarios estará disponible la lista rutas que han sido creadas como públicas, en donde tendrán la opción de unirse al recorrido.</p></td>
+ </tr>
+</table>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2007%20-%20Subsistema%20de%20Administracioacuten%20de%20recorridos.jpg">
+
+
+<h2>Subsistema de Ubicación Inteligente</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify">Subsistema encargado de gestionar las operaciones asociadas con análisis y consumo de elementos en mapas (rutas, puntos de interés, zonas); así como de calcular y presentar de forma amigable métricas sobre rendimiento de los viajes/recorridos que haga un usuario.</p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+<tr>
+  <td>1</td>
+  <td>Usuario móvil</td>
+  <td>Consultar ruta óptima  entre 2 puntos (Optional) - Optimización de rutas y resultados (cercanía, tiempo, favor ciclorutas) (Kernel)</td>
+  <td><p>Un usuario móvil puede consultar la ruta óptima entre 2 puntos en base a una serie de parámetros para optimizarla. Decidiendo posteriormente por ejemplo, iniciar un viaje u organizar un recorrido.</p></td>
+ </tr>
+<tr>
+  <td>2</td>
+  <td>Usuario móvil o web</td>
+  <td>Consultar puntos  de interés (alquiler, taller, tiendas, zonas inseguras) (Kernel) - Optimización de rutas y resultados (cercanía, tiempo, favor ciclorutas) (Kernel)</td>
+  <td><p>Un usuario móvil o web, puede consultar puntos de interés con ciertas parametrizaciones, como que tipo de sitios quiere ver y filtros para optimizar la búsqueda y resultados presentados</p></td>
+ </tr>
+<tr>
+  <td>3</td>
+  <td>Usuario móvil</td>
+  <td>Iniciar/terminar viaje o recorrido (Optional) - Viaje individual (Optional)</td>
+  <td><p>Un usuario móvil inicia su recorrido, el sistema debe iniciar a recopilar datos de ubicacion y dispara tareas de recolección de Métricas e informar puntos de interés.</p></td>
+ </tr>
+<tr>
+  <td>4</td>
+  <td>Usuario móvil</td>
+  <td>Iniciar/terminar viaje o recorrido (Optional) - Viaje grupal (Optional)</td>
+  <td><p>Un conjunto de usuarios móviles inician un viaje en conjunto, como mínimo el sistema debe presentar a sus acompañantes en el recorrido y una forma de comunicacion (mensajeria instantanea, envio de audios)</p></td>
+ </tr>
+<tr>
+  <td>5</td>
+  <td>Usuario móvil</td>
+  <td>Iniciar/terminar viaje o recorrido (Optional) - Informar puntos de interés cercanos (Optional)</td>
+  <td><p>Tras iniciar un recorrido, un usuario móvil recibira información sobre puntos de interés cercanos antes y/o durante su recorrido</p></td>
+ </tr>
+<tr>
+  <td>6</td>
+  <td>Usuario móvil</td>
+  <td>Guardar historial y Métricas de viaje (Optional)</td>
+  <td><p>Tras finalizar un viaje o recorrido, un usuario móvil puede almacenar su historial y Métricas de viaje</p></td>
+ </tr>
+<tr>
+  <td>7</td>
+  <td>Usuario móvil</td>
+  <td>Reportar zonas accidentadas o inseguras (Optional)</td>
+  <td><p>Un usuario o conjunto de usuarios puede reportar sobre accidentes o incidentes de seguridad en una zonal de la ciudad/via</p></td>
+ </tr>
+<tr>
+  <td>8</td>
+  <td>Otro subsistema (disparado por información de direccion de los usuarios proveedores de productos y servicios)</td>
+  <td>Administrar puntos de interés (Kernel)</td>
+  <td><p>Se generan puntos de interés (marcadores sobre un mapa, con información asociada) apartir de información de perfiles como direcciones ( dadas por los proveedores de servicios y productos) o reportes de sitios o zonas (dados por los usuarios).</p></td>
+ </tr>
+<tr>
+  <td>9</td>
+  <td>Usuario móvil</td>
+  <td>Iniciar/terminar viaje o recorrido (Optional) - Calcular Métricas (Optional)</td>
+  <td><p>Calcular la Distancia, el Tiempo, las Calorías, la Velocidad y la Elevación de un recorrido.</p></td>
+ </tr>
+<tr>
+  <td>10</td>
+  <td>Usuario móvil</td>
+  <td>Consultar Métricas (Optional)</td>
+  <td><p>Consultar las métricas calculadas para un recorrido en particular.</p></td>
+ </tr>
+<tr>
+  <td>11</td>
+  <td>Usuario móvil</td>
+  <td>Consultar Métricas Históricas (Optional)</td>
+  <td><p>Consultar el historial de métricas de todos los recorridos, obteniendo promedios para cada métrica.</p></td>
+ </tr>
+</table>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2006%20-%20Subsistema%20de%20Ubicacioacuten%20Inteligente.png">
+
+
+<h2>Subsistema de PQR</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify"></p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+</table>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2008%20-%20Subsistema%20de%20PQR.jpg">
