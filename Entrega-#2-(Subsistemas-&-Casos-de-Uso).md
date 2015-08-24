@@ -490,3 +490,45 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 
 <h3>Diagrama de Caso de Uso</h3>
 <img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2008%20-%20Subsistema%20de%20PQR.jpg">
+
+
+<h2>Subsistema de Administración de Datos Maestro</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify">Subsistema encargado de gestionar las Entidades de Negocio, tales como Usuarios, Publicaciones y Roles y permisos. El Subsistema permite la creación, consulta, modificación y eliminación de dichas entidades.</p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+<tr>
+  <td>1</td>
+  <td>SuperAdmin, Otro subsistema (redes)</td>
+  <td>Administrar Usuarios (Kernel)</td>
+  <td><p>Crear, Consultar, Modificar y Eliminar usuarios en el repositorio de datos.</p></td>
+ </tr>
+<tr>
+  <td>2</td>
+  <td>SuperAdmin, Otro subsistema (compra y venta)</td>
+  <td>Administrar Publicaciones de Productos o Servicios (Kernel)</td>
+  <td><p>Crear, Consultar, Modificar y Eliminar publicaciones en el repositorio de datos.</p></td>
+ </tr>
+<tr>
+  <td>3</td>
+  <td>SuperAdmin, Otro Subsistema (seguridad)</td>
+  <td>Administrar Roles y Permisos (Kernel)</td>
+  <td><p>Crear, Consultar, Modificar y Eliminar roles y los permisos que estos tienen sobre las tablas en el repositorio de datos.</p></td>
+ </tr>
+</table>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2009%20-%20Subsistema%20Datos%20Maestro.png">
