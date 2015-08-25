@@ -36,6 +36,8 @@
     <li><p align="justify">El usuario podrá consultar un historial de las métricas tomadas de recorridos anteriores. Adicionalmente la aplicación presentara estadísticas de todas las métricas recolectadas presentando al usuario la distancia total recorrida, velocidad máxima y la distancia del recorrido más largo. </p></li>
     <li><p align="justify">El usuario podrá consultar en el mapa sitios de interés como rutas preferidas por los usuarios, sitios recomendados para viajar en cicla y talleres.</p></li>
     <li><p align="justify">Los usuarios podrán calificar en un rango de 1 a 5 los sitios visitados y las rutas realizadas.</p></li>
+    <li><p align="justify">La aplicación mostrará en el mapa a los usuarios de la aplicación.</p></li>
+    <li><p align="justify">La aplicación tendrá un sistema de mensajería de texto en el que los usuarios de la aplicación podrán comunicarse. </p></li>
    </ul>
   </td>
  </tr>
