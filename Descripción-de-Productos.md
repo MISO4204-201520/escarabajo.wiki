@@ -3,7 +3,7 @@
   <td><h2>MarketPlace</h2></td>
  <tr>
  <tr>
-  <td>hkdsahdkahdjkashk</td>
+  <td>Aplicativo web especializado en la compra y venta de bicicletas y accesorios de ciclismo en tres modalidades: Entre usuarios naturales pueden intercambiar productos nuevos o usados. Venta de artículos nuevos por parte de tiendas deportivas hacia usuarios naturales. Armado de bicicletas personalizadas a gusto del usuario natural.</td>
  </tr>
  <tr>
   <td><b>Funcionalidades Principales</b></td>
