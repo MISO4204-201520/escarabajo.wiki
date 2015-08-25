@@ -560,7 +560,7 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
    <td colspan="4"><b>Descripción del Subsistema</b></td>
  </tr>
  <tr>
-  <td colspan="4"><p align="justify"></p></td>
+  <td colspan="4"><p align="justify">Subsistema encargado de gestionar y responder solicitudes de peticiones quejas o recursos, ante hechos que se consideren que afecta los intereses particulares de los usuarios de la aplicaciones móvil y web</p></td>
  </tr>
  <tr>
    <td colspan="4"><b>Casos de Uso</b></td>
