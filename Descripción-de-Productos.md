@@ -53,13 +53,8 @@
  <tr>
   <td>
    <ul>
-    <li><p align="justify">Permite a los usuarios de bicicletas seleccionar un grupo de amigos para un tour en particular. Los usuarios podrán definir puntos de encuentro, paradas, rutas y el destino al que se quiere llegar.</p></li>
-    <li><p align="justify">La aplicación calculará automáticamente métricas de los recorridos realizados por el usuario como por ejemplo velocidad máxima, máxima distancia recorrida sin detenerse, tiempo del recorrido y velocidad promedio. </p></li>
-    <li><p align="justify">El usuario podrá consultar un historial de las métricas tomadas de recorridos anteriores. Adicionalmente la aplicación presentara estadísticas de todas las métricas recolectadas presentando al usuario la distancia total recorrida, velocidad máxima y la distancia del recorrido más largo. </p></li>
-    <li><p align="justify">El usuario podrá consultar en el mapa sitios de interés como rutas preferidas por los usuarios, sitios recomendados para viajar en cicla y talleres.</p></li>
-    <li><p align="justify">Los usuarios podrán calificar en un rango de 1 a 5 los sitios visitados y las rutas realizadas.</p></li>
-    <li><p align="justify">La aplicación mostrará en el mapa a los usuarios de la aplicación.</p></li>
-    <li><p align="justify">La aplicación tendrá un sistema de mensajería de texto en el que los usuarios de la aplicación podrán comunicarse entre sí. </p></li>
+    <li><p align="justify">Permite a los usuarios de bicicletas seleccionar un grupo de amigos para un tour en particular. Los usuarios podrán definir en el mapa puntos de encuentro, paradas, rutas y el destino al que se quiere llegar.</p></li>
+    <li><p align="justify">La aplicación mostrará en el mapa parqueaderos, talleres y sitios de alquiler de bicicletas. </p></li>
    </ul>
   </td>
  </tr>
