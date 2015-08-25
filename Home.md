@@ -2,11 +2,8 @@
 
 <div align="center"  >
 <img  
-src="http://i754.photobucket.com/albums/xx188/hank8617/Lineware.jpg"></img>
+src="https://raw.githubusercontent.com/diegossandres/contenidos-escarabajo/master/HomeLineware.jpg"></img>
 </div>
-<div align="center" >
-<img  width="400px" 
-src="https://raw.githubusercontent.com/diegossandres/contenidos-escarabajo/master/logo-escarabajo.jpg"></img>
-</div>
+
 
 
