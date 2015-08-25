@@ -573,44 +573,44 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
  </tr>
 <tr>
   <td>1</td>
-  <td>Usuario móvil o web</td>
+  <td>Usuario</td>
   <td>Envío de queja (Optional)</td>
   <td><p>Enviar queja ante la insatisfacción de la conducta de un servidor</p></td>
  </tr>
 <tr>
   <td>2</td>
-  <td>Usuario móvil o web</td>
+  <td>Usuario</td>
   <td>Envío de petición (Optional)</td>
   <td><p>Enviar solicitud cuando se requiere que se haga modificación a las condiciones del contrato establecido</p></td>
  </tr>
 <tr>
   <td>3</td>
-  <td>Usuario móvil o web</td>
+  <td>Usuario</td>
   <td>Envío de Recurso (Optional)</td>
   <td><p>Enviar de queja ante la inconformidad con los servicios prestados</p></td>
  </tr>
 <tr>
   <td>4</td>
   <td>Administrador del sistema</td>
-  <td>Registrar petición queja o recurso (Kernel)</td>
-  <td><p>Registro de petición hecha por un usuario en las diferentes plataformas</p></td>
+  <td>Registrar petición, queja o recurso (Kernel)</td>
+  <td><p>Registro de peticion hecha por un usuario en las diferentes plataformas</p></td>
  </tr>
 <tr>
   <td>5</td>
   <td>Administrador del sistema</td>
-  <td>Envío de respuesta ante petición, queja o recurso (Kernel)</td>
-  <td><p>Análisis de la queja realizada y respuesta ante dicha queja</p></td>
+  <td>Envio de respuesta ante petición, queja o recurso (Kernel)</td>
+  <td><p>Analisis de la queja realizada y respuesta ante dicha queja</p></td>
  </tr>
 <tr>
   <td>6</td>
   <td>Administrador del sistema</td>
-  <td>Modificar estado de petición, queja o recurso (Kernel)</td>
+  <td>Modificar estado de petición, queja o recurso (Optional)</td>
   <td><p>Modificar el estado de la queja de pendiente a resuelta</p></td>
  </tr>
 </table>
 
 <h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2008%20-%20Subsistema%20de%20PQR.jpg">
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2008%20-%20Subsistema%20de%20PQR.png">
 
 
 <h2>Subsistema de Administración de Datos Maestro</h2>
