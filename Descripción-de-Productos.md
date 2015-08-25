@@ -53,8 +53,10 @@
  <tr>
   <td>
    <ul>
-    <li><p align="justify">Permite a los usuarios de bicicletas seleccionar un grupo de amigos para un tour en particular. Los usuarios podrán definir en el mapa puntos de encuentro, paradas, rutas y el destino al que se quiere llegar.</p></li>
+    <li><p align="justify">Permite a los usuarios de bicicletas seleccionar un grupo de amigos para un tour en particular.</p></li>
+    <li><p align="justify">Los usuarios podrán definir en el mapa puntos de encuentro, paradas, rutas y el destino al que se   quiere llegar.</p></li>
     <li><p align="justify">La aplicación mostrará en el mapa parqueaderos, talleres y sitios de alquiler de bicicletas. </p></li>
+    <li><p align="justify">La aplicación tendrá un sistema de mensajería de texto en el que los usuarios podrán comunicarse con otros usuarios de la aplicación, ya sea mediante conversaciones individuales o grupales. </p></li>
    </ul>
   </td>
  </tr>
