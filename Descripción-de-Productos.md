@@ -35,7 +35,7 @@
     <li><p align="justify">La aplicación calculará automáticamente métricas de los recorridos realizados por el usuario como por ejemplo velocidad máxima, máxima distancia recorrida sin detenerse, tiempo del recorrido y velocidad promedio. </p></li>
     <li><p align="justify">El usuario podrá consultar un historial de las métricas tomadas de recorridos anteriores. Adicionalmente la aplicación presentara estadísticas de todas las métricas recolectadas presentando al usuario la distancia total recorrida, velocidad máxima y la distancia del recorrido más largo. </p></li>
     <li><p align="justify">El usuario podrá consultar en el mapa sitios de interés como rutas preferidas por los usuarios, sitios recomendados para viajar en cicla y talleres.</p></li>
-    <li><p align="justify">Provee un espacio con noticias relacionadas al ciclismo para que los usuarios se mantengan informados acerca de lo que sucede con la comunidad ciclista.</p></li>
+    <li><p align="justify">Los usuarios podrán calificar en un rango de 1 a 5 los sitios visitados y las rutas realizadas.</p></li>
    </ul>
   </td>
  </tr>
