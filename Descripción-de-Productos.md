@@ -53,7 +53,7 @@
  <tr>
   <td>
    <ul>
-    <li><p align="justify">Permite a los usuarios de bicicleta consultar una ruta óptima entre dos puntos en el mapa de la ciudad, tomando en cuenta factores como distancia mínima, acceso a ciclorutas, zonas peligrosas, entre otras.</p></li>
+    <li><p align="justify">Permite a los usuarios de bicicletas seleccionar un grupo de amigos para un tour en particular. Los usuarios podrán definir puntos de encuentro, paradas, rutas y el destino al que se quiere llegar.</p></li>
     <li><p align="justify">La aplicación calculará automáticamente métricas de los recorridos realizados por el usuario como por ejemplo velocidad máxima, máxima distancia recorrida sin detenerse, tiempo del recorrido y velocidad promedio. </p></li>
     <li><p align="justify">El usuario podrá consultar un historial de las métricas tomadas de recorridos anteriores. Adicionalmente la aplicación presentara estadísticas de todas las métricas recolectadas presentando al usuario la distancia total recorrida, velocidad máxima y la distancia del recorrido más largo. </p></li>
     <li><p align="justify">El usuario podrá consultar en el mapa sitios de interés como rutas preferidas por los usuarios, sitios recomendados para viajar en cicla y talleres.</p></li>
