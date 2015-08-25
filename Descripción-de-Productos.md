@@ -45,7 +45,7 @@
   <td><h2>Bicitours</h2></td>
  <tr>
  <tr>
-  <td>Aplicación móvil y web para usuarios de bicicletas que les gusta ir a visitar sitios dentro y fuera de la ciudad con su grupo de amigos. A través de la aplicación los usuarios podrán armar grupos de amigos, comunicarse entre ellos por medio un sistema de mensajería de texto, definir puntos de encuentro y rutas hacia el destino fijado. La aplicación presentará a los usuarios información sobre   </td>
+  <td>Aplicación móvil y web para usuarios de bicicletas que les gusta ir a visitar sitios dentro y fuera de la ciudad con su grupo de amigos. A través de la aplicación los usuarios podrán armar grupos de amigos, comunicarse entre ellos por medio un sistema de mensajería de texto, definir puntos de encuentro y rutas hacia el destino fijado. La aplicación presentará a los usuarios información sobre parqueaderos y sitios de alquiler de bicicletas.   </td>
  </tr>
  <tr>
   <td><b>Funcionalidades Principales</b></td>
