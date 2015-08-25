@@ -6,9 +6,17 @@
   <td>hkdsahdkahdjkashk</td>
  </tr>
  <tr>
-  <td>Funcionalidades Principales</td>
+  <td><b>Funcionalidades Principales</b></td>
  </tr>
  <tr>
-  <td>kjdhsakjdhasjkdhkajsdas</td>
+  <td>
+   <ul>
+    <li><p align="justify">Provee un espacio para que los usuarios puedan publicitar y ponerse en contacto con otros usuarios para la venta y compra de artículos, como bicicletas, partes de bicicleta, accesorios, entre otros.</p></li>
+    <li><p align="justify">Permite a lo usuarios registrados en la aplicación confeccionar sus bicicletas, seleccionando entre un conjunto de partes “configurables/personalizables” previamente determinado.</p></li>
+    <li><p align="justify">Provee un espacio para que tiendas deportivas especializadas en el área del ciclismo ofrezcan a los usuarios registrados en la aplicación sus productos.</p></li>
+    <li><p align="justify">A través de valoraciones a productos y proveedores, artículos comprados y comentarios realizados por parte de los usuarios, el sistema proveerá recomendaciones a sus suscriptores sobre otros artículos que le puedan interesar de acuerdo a  sus gustos.</p></li>
+    <li><p align="justify">Provee un espacio con noticias relacionadas al ciclismo para que los usuarios se mantengan informados acerca de lo que sucede con la comunidad ciclista.</p></li>
+   </ul>
+  </td>
  </tr>
 </table>
