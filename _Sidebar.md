@@ -1,4 +1,4 @@
-[[Proyecto Escarabajo]]
+[[Home]]
 
 **Entregas**
 1. [[Entrega #1 (Canvas y Presentación)]]
