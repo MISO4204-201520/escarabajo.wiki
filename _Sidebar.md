@@ -1,2 +1,2 @@
-[[Proyecto Escarabajo]]
+[[Home]]
 
