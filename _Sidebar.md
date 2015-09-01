@@ -14,6 +14,12 @@
 
 **3. Diseño**
 
+3.1. [[Diagrama de Componentes]]
+
+3.2. [[Diagrama de Clases]]
+
+3.3. [[Diagrama de Despliegue]]
+
 **4. Entregas**
 
 4.1. [[Entrega #1 (Canvas & Presentación)]]
