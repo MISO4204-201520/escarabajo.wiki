@@ -79,8 +79,25 @@ Para mayor resolución de las imágenes, dar click sobre estas.
 <h3>Diagrama de Caso de Uso</h3>
 <img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Ubicacion%20Inteligente%20.png">
 
+<h2>Subsistema de Recorridos en Grupo</h2>
 
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Administracioacuten%20de%20Recorridos.jpg">
 
+<h2>Subsistema de Administración Social y Mensajería</h2>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Administracioacuten%20Social.jpg">
+
+<h2>Subsistema de Gestión de Alquileres</h2>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gestioacuten%20de%20Alquileres.jpg">
+
+<h2>Subsistema de Generación de Reportes</h2>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gestioacuten%20de%20Reportes.png">
 
 <h2>Subsistema de Datos Maestro</h2>
 
