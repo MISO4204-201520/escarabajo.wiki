@@ -16,7 +16,7 @@
 
 **4. Entregas**
 
-4.1. [[Entrega #1 (Canvas y Presentación)]]
+4.1. [[Entrega #1 (Canvas & Presentación)]]
 
 4.2. [[Entrega #2 (Subsistemas & Casos de Uso)]]
 
