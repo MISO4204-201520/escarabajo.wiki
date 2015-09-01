@@ -63,3 +63,33 @@ Para mayor resolución de las imágenes, dar click sobre estas.
 
 
 <h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=53809595&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
+
+<h2>Subsistema de Seguridad</h2>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Seguridad.jpg">
+
+<h2>Subsistema de Personalización de Bicicletas</h2>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Personalizacioacuten%20de%20Bicicletas.jpg">
+
+<h2>Subsistema de Ubicación Inteligente</h2>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Ubicacion%20Inteligente%20.png">
+
+
+
+
+<h2>Subsistema de Datos Maestro</h2>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Datos%20Maestro.png">
+
+<h2>Subsistema de Gamification</h2>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gamificacion%20Revisado.png">
+
+
