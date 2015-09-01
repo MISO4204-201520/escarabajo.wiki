@@ -7,7 +7,46 @@ Para mayor resolución de las imágenes, dar click sobre estas.
 <h2>Análisis de Variabilidad</h2>
 
 <table>
- 
+ <tr>
+  <td>Número de Características</td>
+  <td>92</td>
+ </tr>
+ <tr>
+  <td>Número de Características Concretas</td>
+  <td>91</td>
+ </tr>
+ <tr>
+  <td>Número de Características Abstractas</td>
+  <td>1</td>
+ </tr>
+ <tr>
+  <td>Número de Características Ramas</td>
+  <td>27</td>
+ </tr>
+ <tr>
+  <td>Número de Características Hojas</td>
+  <td>65</td>
+ </tr>
+ <tr>
+  <td>Número de Restricciones</td>
+  <td>11</td>
+ </tr>
+ <tr>
+  <td>Número de Características en las Restricciones</td>
+  <td>17</td>
+ </tr>
+ <tr>
+  <td>Número Relativo de Características en las Restricciones</td>
+  <td>0,184</td>
+ </tr>
+ <tr>
+  <td>Número de Configuraciones</td>
+  <td>177.120</td>
+ </tr>
+ <tr>
+  <td>Factor de Variabilidad</td>
+  <td>4,800847E-15</td>
+ </tr>
 </table>
 
 <h2>Diagrama de Componentes</h2>
