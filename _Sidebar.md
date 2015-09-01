@@ -1,21 +1,23 @@
 [[Home]]
 
-**Lineware**
+**1. Lineware**
 
-1. [[Integrantes]]
+1.1. [[Integrantes]]
 
-**Planeación**
+**2. Planeación**
 
-1. [[Modelo de Negocio]]
+2.1. [[Modelo de Negocio]]
 
-2. [[Metodología y Calendario]]
+2.2. [[Metodología y Calendario]]
 
-3. [[Descripción de Productos]]
+2.3. [[Descripción de Productos]]
 
-**Entregas**
+**3. Diseño**
 
-1. [[Entrega #1 (Canvas y Presentación)]]
+**4. Entregas**
 
-2. [[Entrega #2 (Subsistemas & Casos de Uso)]]
+4.1. [[Entrega #1 (Canvas y Presentación)]]
 
-3. [[Entrega #3 (Diagramas de Variabilidad & Diseño)]]
+4.2. [[Entrega #2 (Subsistemas & Casos de Uso)]]
+
+4.3. [[Entrega #3 (Diagramas de Variabilidad & Diseño)]]
