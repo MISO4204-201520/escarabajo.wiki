@@ -1,1 +1,1 @@
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Despliegue.jpg"/img>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Componentes.png"/img>
