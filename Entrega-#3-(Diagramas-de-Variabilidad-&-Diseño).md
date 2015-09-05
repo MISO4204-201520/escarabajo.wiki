@@ -2,7 +2,7 @@ Para mayor resolución de las imágenes, dar click sobre estas.
 
 <h2>Diagrama de Variabilidad</h2>
 
-<a href="https://goo.gl/photos/cydDTgcDfAL4CxEL9" target="_blank"><img src="https://goo.gl/photos/WPnKGxWWmKVFDKHbA.png"/></a>
+<a href="https://goo.gl/photos/WPnKGxWWmKVFDKHbA" target="_blank"><img src="https://goo.gl/photos/WPnKGxWWmKVFDKHbA"/></a>
 
 
 
