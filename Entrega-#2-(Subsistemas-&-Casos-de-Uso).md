@@ -75,7 +75,7 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
 
 
 <h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2001%20-%20Subsistema%20de%20Seguridad%20.png">
+<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg">
 
 
 <h2>Subsistema de Administración Social</h2>
