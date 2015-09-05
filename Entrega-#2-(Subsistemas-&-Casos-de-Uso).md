@@ -77,6 +77,184 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
 <h3>Diagrama de Caso de Uso</h3>
 <img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg">
 
+<h2>Subsistema de Recomendaciones</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify">Este subsistema proporciona a los usuarios (Web o móvil) una serie de sugerencias personalizadas sobre proveedores, productos o servicios, por medio del procesamiento de datos sobre: calificaciones que se han realizado a proveedores o artículos, comentarios e información de perfil de los usuarios, con lo que se logra encuentrar un subconjunto de ítems que pueden resultar de interés para el usuario.</p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+ <tr>
+  <td>1</td>
+  <td>Usuario móvil o webos</td>
+  <td>Registro (Kernel) - Registro local (Optional)</td>
+  <td><p> Luego de realizar una compra (subsistema venta/compra) el usuario puede dar una valoración entre 0 y 5 al producto, e ingresar un comentario que describa su opinión sobre el mismo.</p></td>
+ </tr>
+<tr>
+  <td>2</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Registro (Kernel) - Registro usando red social (Kernel)</td>
+  <td><p> Luego de realizar una compra (subsistema venta/compra) el usuario puede dar una valoración entre 0 y 5 al proveedor, e ingresar un comentario que describa su opinión sobre el mismo.</p></td>
+ </tr>
+<tr>
+  <td>3</td>
+  <td>Otro subsistema</td>
+  <td>Registro (Kernel) - Cifrar mensaje o paquete (encriptación) (Kernel)</td>
+  <td><p> Cada periodo de tiempo se ejecutará una tarea para el procesamiento de datos (comentarios, valoraciones, perfil de usuario), que permita establecer grupos de usuarios con las mismas preferencias, con lo que se realizarán recomendaciones a cada usuario de acuerdo a sus gustos. </p></td>
+ </tr>
+<tr>
+  <td>4</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Login (Kernel) - Validar credenciales (autenticación) (Kernel) - Autenticar local (Optional)</td>
+  <td><p>Cuando el usuario ingresa a la aplicación podrá observar la lista de productos que según su preferencias pueden ser de interés.</p></td>
+ </tr>
+  </table>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg">
+
+
+
+
+<h2>Subsistema de  Compra/Venta</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify">Este subsistema se encarga de la gestión de compra y venta de artículos, ya sea por parte de una persona natural o una persona juridica; a la vez permitirá a los proveedores llevar el control de sus ventas, así como toda la documentación relacionada con el cierre de una venta.</p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+
+
+ <tr>
+  <td>1</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Buscar producto(optional)</td>
+  <td><p> El usuario podrá ingresar a la aplicación y filtrar los productos de acuerdo a una categoria  </p></td>
+ </tr>
+<tr>
+  <td>2</td>
+  <td>Usuario móvil o web</td>
+  <td>Listrar productos (optional)</td>
+  <td><p> el usuario podrá ver los productos que se ajustan de acuerdo a los criterios de búsqueda   </p></td>
+ </tr>
+<tr>
+  <td>3</td>
+  <td>Usuario móvil o web</td>
+  <td>Iniciar carrito de venta (optional)</td>
+  <td><p>El usuario podrá crear un carrito de compra en el cual se incluyen los productos que se seleccionan  </p></td>
+ </tr>
+<tr>
+  <td>4</td>
+  <td>Usuario móvil o web</td>
+  <td>Agregar productos al carrito de compra(optional)</td>
+  <td><p>El usuario podrá seleccionar un producto e ir agregandolo a su carritro de compras   </p></td>
+ </tr>
+<tr>
+  <td>5</td>
+  <td>Usuario móvil o web</td>
+  <td>Eliminar productos (optional)</td>
+  <td><p>El usuario podrá eliminar cualquier producto de su carrito de compra   </p></td>
+ </tr>
+<tr>
+  <td>6</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Compra de productos (optional)</td>
+  <td><p>El usuario podrá concluir con el proceso de compra al pagar por los artículos que se encuentren en el carrito.</p></td>
+ </tr>
+<tr>
+  <td>7</td>
+  <td>Usuario móvil o web</td>
+  <td>transacción bancaria (optional)</td>
+  <td><p>El usuario podrá efectuar la transacción de pago de los productos que previamente han sido seleccionados.</p></td>
+ </tr>
+<tr>
+  <td>8</td>
+  <td> Proveedor de Servicios o bicicletas personalizadas (Vendedor)</td>
+  <td>Solicitud de venta (optional)</td>
+  <td><p>El proveedor de servicios podrá enviar la solicitud para que sus productos se exhiban en la aplicación.</p></td>
+ </tr>
+<tr>
+  <td>9</td>
+  <td>Proveedor de Servicios o bicicletas personalizadas (Vendedor)</td>
+  <td>Crear productos (optional)</td>
+  <td><p>El proveedor podrá modificar los productos que previamente ya han sido registrados.</p></td>
+ </tr>
+
+<tr>
+  <td>9</td>
+  <td>Proveedor de Servicios o bicicletas personalizadas (Vendedor)</td>
+  <td>Modificar productos (Kernel)</td>
+  <td><p>El proveedor podrá eliminar uno de sus productos que estan publicados.</p></td>
+ </tr>
+
+<tr>
+  <td>9</td>
+  <td>Proveedor de Servicios o bicicletas personalizadas (Vendedor)</td>
+  <td>Eliminar productos (Kernel)</td>
+  <td><p>El proveedor podrá recibir la solicitud de compra por parte de un usuario .</p></td>
+ </tr>
+
+<tr>
+  <td>9</td>
+  <td>Proveedor de Servicios o bicicletas personalizadas (Vendedor)</td>
+  <td>Solicitud de Proceso de compra(Kernel)</td>
+  <td><p>El proveedor podrá aprobar o negar la solicitud de compra de uno o varios artículos.</p></td>
+ </tr>
+
+<tr>
+  <td>9</td>
+  <td>Proveedor de Servicios o bicicletas personalizadas (Vendedor)</td>
+  <td>Solicitud de compra (Kernel)</td>
+  <td><p>El proveedor podrá aprobar o negar la solicitud de compra de uno o varios artículos.</p></td>
+ </tr>
+
+<tr>
+  <td>9</td>
+  <td>Proveedor de Servicios o bicicletas personalizadas (Vendedor)</td>
+  <td>Certificados de Compra (Kernel)</td>
+  <td><p>El proveedor podrá entregar certificados cuando se concreta una compra.</p></td>
+ </tr>
+</table>
+
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <h2>Subsistema de Administración Social</h2>
 
