@@ -380,6 +380,6 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 
 
 <h3>Diagrama de Caso de Uso</h3>
-<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg">
+<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Use%20Case%20-%20Personalizacioacuten%20de%20Bicicletas_zpsioleazds.jpg">
 
 <h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=1661146668&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
