@@ -249,6 +249,78 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
 
 
 
+<h2>Subsistema de Noticias</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify">Este subsistema se encarga de presentar las noticias del mundo del ciclismo a los usuarios de la aplicación dándole la opción de filtrarlas. También proporciona  al administrador del sistema la posibilidad de administrar las noticias que se presentan a los usuarios y definir los servicios proveedores de noticias.				  </p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+ <tr>
+  <td>1</td>
+  <td>Usuario móvil o web,Otros susbsistemas</td>
+  <td>Consultar noticias (Kernel)</td>
+  <td><p>El usuario o otros subsistemas podrán consultar las últimas noticias del mundo del ciclismo.     </p></td>
+ </tr>
+<tr>
+  <td>2</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Busqueda especifica (optional)</td>
+  <td><p>El usuario podrá realizar una búsqueda específica de noticias filtrando por nombre, fecha y/o país.    </p></td>
+ </tr>
+<tr>
+  <td>3</td>
+  <td>Administrador del sistema</td>
+  <td>Noticias (Kernel) - Priorizar noticias  (Kernel)</td>
+  <td><p> El administrador del sistema podrá priorizar las noticias que sean consultadas de servicios proveedores de noticias. Esta priorización podrá ser utilizada para definir el orden en el que aparecen las noticias. </p></td>
+ </tr>
+<tr>
+  <td>4</td>
+  <td>Administrador del sistema</td>
+  <td>Noticias (Kernel) - publicar noticia(Kernel)</td>
+  <td><p> El administrador del sistema podrá definir si una noticia consultada de los servicios proveedores de noticias es publicada para que la vean los usuarios de la aplicación.  </p></td>
+ </tr>
+<tr>
+  <td>5</td>
+  <td>Administrador del sistema</td>
+  <td>Noticias (Kernel) - editar noticia (Kernel) - Autenticar usando red social (Kernel)</td>
+  <td><p>El administrador podrá editar una noticia que haya sido consultada por medio de los servicios proveedores de noticias.   </p></td>
+ </tr>
+<tr>
+  <td>6</td>
+  <td>Administrador del sistema</td>
+  <td>Noticias (Kernel) - eliminar noticia(Kernel)</td>
+  <td><p>El administrador del sistema podrá eliminar un noticia para que ya no pueda ser ni editada ni visualizada por los usuarios.    </p></td>
+ </tr>
+<tr>
+  <td>7</td>
+  <td>Administrador del sistema</td>
+  <td>Noticias (Kernel) - definir noticia  (Kernel)</td>
+  <td><p> El administrador del sistema podrá definir cuales son los servicios proveedores de noticias de la aplicación.  </p></td>
+ </tr>
+</table>
+
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg">
+
+
+
+
+
+
+
 
 
 
