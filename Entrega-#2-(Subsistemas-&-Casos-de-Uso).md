@@ -327,5 +327,82 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 <h3>Diagrama de Caso de Uso</h3>
 <img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2007%20-%20Subsistema%20de%20Administracioacuten%20de%20recorridos.jpg">
 
+<h2>Subsistema de Personalización de Bicicletas</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify">Este subsistema permite a los usuarios armar estructuralmente una bicicleta , en el cual se seleccionara un core (marco) y sobre el se irán adaptando las diferentes partes al core. También se encargara de la gestión de compra de la bicicleta armada 				.</p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+ <tr>
+  <td>1</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Personalizador(optional) - selector de marco (Kernel)</td>
+  <td><p>Permite al usuario adicionar partes de la bicicleta al marco(core) seleccionado</p></td>
+ </tr>
+<tr>
+  <td>2</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Personalizador(optional) - agregar productos (kernel)</td>
+  <td><p>Permite al usuario agregar productos al core seleccionado.</p></td>
+ </tr>
+<tr>
+  <td>3</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos, Otro subsistema</td>
+  <td>Personalizador(optional) - Cifrar mensaje o paquete (encriptación) (Kernel)</td>
+  <td><p>Permite al usuario eliminar partes que previamente han sido seleccionadas.</p></td>
+ </tr>
+<tr>
+  <td>4</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Personalizador(optional) - Validar credenciales (autenticación) (Kernel) - Autenticar local (Optional)</td>
+  <td><p>Permite al usuario ver la especificacion de tanto el core como los productos que han sido adicionados</p></td>
+ </tr>
+<tr>
+  <td>5</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Personalizador(optional) - Validar credenciales (autenticación) (Kernel) - Autenticar usando red social (Kernel)</td>
+  <td><p>El usuario podrá concluir con el proceso de compra al pagar por la bicicleta armada.</p></td>
+ </tr>
+<tr>
+  <td>6</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Personalizador(optional) - Validar rol (autorización) (Kernel)</td>
+  <td><p>Se debe garantizar que cuando un usuario inicie una actividad de ingreso, en cualquiera de los productos, este solo pueda acceder a los roles que tiene permiso/autorización</p></td>
+ </tr>
+<tr>
+  <td>7</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Personalizador(optional) - Cifrar mensaje o paquete (encriptación) (Kernel)</td>
+  <td><p>Se debe garantizar que cuando un usuario inicie una actividad de ingreso, en cualquiera de los productos, está se realice utilizando un canal seguro.</p></td>
+ </tr>
+<tr>
+  <td>8</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Personalizador(optional)</td>
+  <td><p>Un usuario móvil o web tiene la posibilidad de cerras su sesión en cualquiera de los productos de la línea. Así como se deben manejar time-outs y periodos de expiracion para tokens de autenticacion.</p></td>
+ </tr>
+<tr>
+  <td>9</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Personalizador(optional)</td>
+  <td><p>Un usuario móvil o web tiene la posibilidad de recuperar su contraseña desde cualquiera de los productos de la línea. </p></td>
+ </tr>
+</table>
+
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg">
 
 <h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=1661146668&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
