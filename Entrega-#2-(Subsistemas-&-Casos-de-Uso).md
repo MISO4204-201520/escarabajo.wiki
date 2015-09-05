@@ -634,7 +634,72 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
  </tr>
 <tr>
 
+
+
+
+
+
+<h2>Subsistema de Administración de datos maestro </h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify"> Subsistema encargado de gestionar las Entidades de Negocio, tales como Usuarios, Publicaciones y Roles y permisos. El Subsistema permite la creación, consulta, modificación y eliminación de dichas entidades.				 </p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+ <tr>
+  <td>1</td>
+  <td>SuperAdmin, Otro subsistema (redes)</td>
+  <td>Gestion de usuarios (Kernel)</td>
+  <td><p>  Crear, Consultar, Modificar y Eliminar usuarios en el repositorio de datos.   </p></td>
+ </tr>
+<tr>
+  <td>2</td>
+  <td>SuperAdmin, Otro subsistema (compra y venta)</td>
+  <td>Gestion de publicaciones (Kernel)</td>
+  <td><p> Crear, Consultar, Modificar y Eliminar publicaciones en el repositorio de datos.   </p></td>
+ </tr>
+<tr>
+  <td>3</td>
+  <td>SuperAdmin, Otro Subsistema (seguridad)</td>
+  <td>Gestor de permisos (Kernel)</td>
+  <td><p>Crear, Consultar, Modificar y Eliminar roles y los permisos que estos tienen sobre las tablas en el repositorio de datos.  </p></td>
+ </tr>
+<tr>
+  <td>4</td>
+  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
+  <td>Login (Kernel) - Validar credenciales (autenticación) (Kernel) - Autenticar local (Optional)</td>
+  <td><p>   </p></td>
+ </tr>
+
 </table>
+
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg">
+
+
+
+
+
+
+
+
+
+</table>
+
+
+
 
 
 <h3>Diagrama de Caso de Uso</h3>
