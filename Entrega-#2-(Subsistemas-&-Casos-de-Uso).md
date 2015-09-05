@@ -354,51 +354,28 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 <tr>
   <td>2</td>
   <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
-  <td>Personalizador(optional) - agregar productos (kernel)</td>
-  <td><p>Permite al usuario agregar productos al core seleccionado.</p></td>
+  <td>Personalizador(optional) - Gestion de productos(kernel)</td>
+  <td><p>Permite al usuario gestionar los productos que selecciona para personalizar la bicicleta.</p></td>
  </tr>
 <tr>
   <td>3</td>
-  <td>Usuario móvil o web, Proveedor de Servicios o Artículos, Otro subsistema</td>
-  <td>Personalizador(optional) - Cifrar mensaje o paquete (encriptación) (Kernel)</td>
-  <td><p>Permite al usuario eliminar partes que previamente han sido seleccionadas.</p></td>
- </tr>
-<tr>
-  <td>4</td>
   <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
-  <td>Personalizador(optional) - Validar credenciales (autenticación) (Kernel) - Autenticar local (Optional)</td>
-  <td><p>Permite al usuario ver la especificacion de tanto el core como los productos que han sido adicionados</p></td>
+  <td>Personalizador(optional) - Administrar Configuración(kernel)</td>
+  <td><p>Permite al usuario guardar una configuración de la bicicleta armada, para que pueda retomar la configuración y continué con la  personalización .</p></td>
  </tr>
 <tr>
   <td>5</td>
   <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
-  <td>Personalizador(optional) - Validar credenciales (autenticación) (Kernel) - Autenticar usando red social (Kernel)</td>
-  <td><p>El usuario podrá concluir con el proceso de compra al pagar por la bicicleta armada.</p></td>
+  <td>Personalizador(optional) - Consultar facturación (autenticación) (Kernel) - Autenticar usando red social (Kernel)</td>
+  <td><p>Permite al usuario consultar las facturas de los productos que a adquirido a través de la aplicación.</p></td>
  </tr>
 <tr>
   <td>6</td>
-  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
-  <td>Personalizador(optional) - Validar rol (autorización) (Kernel)</td>
-  <td><p>Se debe garantizar que cuando un usuario inicie una actividad de ingreso, en cualquiera de los productos, este solo pueda acceder a los roles que tiene permiso/autorización</p></td>
+  <td>Proveedor de Servicios o Artículos</td>
+  <td>Personalizador(optional) - Administrar productos (Kernel)</td>
+  <td><p>Permite al proveedor de servicios administrar los productos que se esten publicados en la aplicación</p></td>
  </tr>
 <tr>
-  <td>7</td>
-  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
-  <td>Personalizador(optional) - Cifrar mensaje o paquete (encriptación) (Kernel)</td>
-  <td><p>Se debe garantizar que cuando un usuario inicie una actividad de ingreso, en cualquiera de los productos, está se realice utilizando un canal seguro.</p></td>
- </tr>
-<tr>
-  <td>8</td>
-  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
-  <td>Personalizador(optional)</td>
-  <td><p>Un usuario móvil o web tiene la posibilidad de cerras su sesión en cualquiera de los productos de la línea. Así como se deben manejar time-outs y periodos de expiracion para tokens de autenticacion.</p></td>
- </tr>
-<tr>
-  <td>9</td>
-  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
-  <td>Personalizador(optional)</td>
-  <td><p>Un usuario móvil o web tiene la posibilidad de recuperar su contraseña desde cualquiera de los productos de la línea. </p></td>
- </tr>
 </table>
 
 
