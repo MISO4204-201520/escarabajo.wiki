@@ -2,7 +2,9 @@ Para mayor resolución de las imágenes, dar click sobre estas.
 
 <h2>Diagrama de Variabilidad</h2>
 
-<a href="https://goo.gl/photos/cydDTgcDfAL4CxEL9" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/diagramaVariabilidad.png"/></a>
+<a href="https://goo.gl/photos/cydDTgcDfAL4CxEL9" target="_blank"><img src="https://goo.gl/photos/WPnKGxWWmKVFDKHbA.png"/></a>
+
+
 
 <h2>Análisis de Variabilidad</h2>
 
@@ -108,5 +110,4 @@ Para mayor resolución de las imágenes, dar click sobre estas.
 
 <h3>Diagrama de Caso de Uso</h3>
 <img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gamificacion%20Revisado.png">
-
 
