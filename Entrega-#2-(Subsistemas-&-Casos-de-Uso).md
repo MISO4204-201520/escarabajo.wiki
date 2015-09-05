@@ -577,14 +577,14 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 <h3>Diagrama de Caso de Uso</h3>
 <img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2007%20-%20Subsistema%20de%20Administracioacuten%20de%20recorridos.jpg">
 
-<h2>Subsistema de Personalización de Bicicletas</h2>
+<h2>Subsistema de PQR</h2>
 
 <table>
  <tr>
    <td colspan="4"><b>Descripción del Subsistema</b></td>
  </tr>
  <tr>
-  <td colspan="4"><p align="justify">Este subsistema permite a los usuarios armar estructuralmente una bicicleta , en el cual se seleccionara un core (marco) y sobre el se irán adaptando las diferentes partes al core. También se encargara de la gestión de compra de la bicicleta armada 				.</p></td>
+  <td colspan="4"><p align="justify">Subsistema encargado de gestionar y respoder solicitudes de peticiones quejas o recursos , ante hechos que se consideren que afecta los intereses particulares de los usuarios de la aplicaciones movil y web.</p></td>
  </tr>
  <tr>
    <td colspan="4"><b>Casos de Uso</b></td>
@@ -597,35 +597,43 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
  </tr>
  <tr>
   <td>1</td>
-  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
-  <td>Personalizador(optional) - selector de marco (Kernel)</td>
-  <td><p>Permite al usuario adicionar partes de la bicicleta al marco(core) seleccionado</p></td>
+  <td>Usuario móvil o web</td>
+  <td>Queja por la atencion(optional)</td>
+  <td><p>Enviar queja ante la insatisfacción de la conducta de un servidor.</p></td>
  </tr>
 <tr>
   <td>2</td>
-  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
-  <td>Personalizador(optional) - Gestion de productos(kernel)</td>
-  <td><p>Permite al usuario gestionar los productos que selecciona para personalizar la bicicleta.</p></td>
+  <td>Usuario móvil o web</td>
+  <td>Petición condiciones del servicio(optional) - Gestion de productos(kernel)</td>
+  <td><p>Enviar solicitud cuando se requiere que se haga modificación a las condiciones del contrato establecido.</p></td>
  </tr>
 <tr>
   <td>3</td>
-  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
-  <td>Personalizador(optional) - Administrar Configuración(kernel)</td>
-  <td><p>Permite al usuario guardar una configuración de la bicicleta armada, para que pueda retomar la configuración y continué con la  personalización .</p></td>
+  <td>Usuario móvil o web</td>
+  <td>Envio de queja(optional)</td>
+  <td><p>Enviar de queja ante la inconformidad con los servicios prestados</p></td>
  </tr>
 <tr>
   <td>5</td>
-  <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
-  <td>Personalizador(optional) - Consultar facturación (autenticación) (Kernel) - Autenticar usando red social (Kernel)</td>
-  <td><p>Permite al usuario consultar las facturas de los productos que a adquirido a través de la aplicación.</p></td>
+  <td>Administrador del sistema</td>
+  <td>Peticion(Kernel)</td>
+  <td><p>Registro de petición hecha por un usuario en las diferentes plataformas.</p></td>
  </tr>
 <tr>
   <td>6</td>
-  <td>Proveedor de Servicios o Artículos</td>
-  <td>Personalizador(optional) - Administrar productos (Kernel)</td>
-  <td><p>Permite al proveedor de servicios administrar los productos que se esten publicados en la aplicación</p></td>
+  <td>Administrador del sistema</td>
+  <td>Analisis de la queja(Kernel)</td>
+  <td><p>Analisis de la queja realizada y respuesta ante dicha queja</p></td>
  </tr>
 <tr>
+<tr>
+  <td>6</td>
+  <td>Administrador del sistema</td>
+  <td>Modificar estado de queja(optional)</td>
+  <td><p>Modificar el estado de la queja de pendiente a resuelta</p></td>
+ </tr>
+<tr>
+
 </table>
 
 
