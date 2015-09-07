@@ -633,10 +633,10 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
   <td><p>Modificar el estado de la queja de pendiente a resuelta</p></td>
  </tr>
 <tr>
+</table>
 
-
-
-
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2007%20-%20Subsistema%20de%20Administracioacuten%20de%20recorridos.jpg">
 
 
 <h2>Subsistema de Administración de datos maestro </h2>
@@ -689,20 +689,5 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 <img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg">
 
 
-
-
-
-
-
-
-
-</table>
-
-
-
-
-
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Use%20Case%20-%20Personalizacioacuten%20de%20Bicicletas_zpsioleazds.jpg">
 
 <h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=1661146668&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
