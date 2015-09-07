@@ -686,7 +686,7 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 
 
 <h3>Diagrama de Caso de Uso</h3>
-<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg">
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2009%20-%20Subsistema%20Datos%20Maestro.png">
 
 
 
