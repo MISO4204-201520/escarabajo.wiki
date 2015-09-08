@@ -506,14 +506,7 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 
 
 <h3>Diagrama de Caso de Uso</h3>
-<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg">
-
-
-
-
-
-
-
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gamificacion%20Revisado.png">
 
 
 
@@ -542,6 +535,43 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 
 <a href="https://drive.google.com/file/d/0B0PLt7qhI1pWdlpjSGZTODNyRlE/view?pli=1" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Clases.png"/img></a>
 
+
+
+
+
+
+
+<h2>Subsistema de Generación de Reportes</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify">Subsistema encargado de la generación de reportes para consulta de métricas de los recorridos y sus estadísticas.</p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+ <tr>
+  <td>1</td>
+  <td>Usuario móvil</td>
+  <td>Generar report (Kernel) - Registro local (Optional)</td>
+  <td><p>Generar un reporte que permita conocer los kilómetros recorridos, lugares visitados (lugares origen y destino), horas del día de desplazamiento, tiempo empleado, calorías quemadas, paradas realizadas y velocidad promedio para todos los recorridos realizados durante un rango de fechas elegido por el usuario.</p></td>
+ </tr>
+</table>
+
+<h2>Subsistema de Generación de Reportes</h2>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gestioacuten%20de%20Reportes.png">
+
 <h2>Diagrama de Despliegue</h2>
 
 <a href="https://drive.google.com/file/d/0B5LsPnosUJBea2t0UXl5TUtZWmM/view?usp=sharing" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Despliegue.jpg"/img></a>
@@ -549,47 +579,8 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 
 <h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=53809595&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
 
-<h2>Subsistema de Seguridad</h2>
 
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Seguridad.jpg">
 
-<h2>Subsistema de Personalización de Bicicletas</h2>
 
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Personalizacioacuten%20de%20Bicicletas.jpg">
 
-<h2>Subsistema de Ubicación Inteligente</h2>
 
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Ubicacion%20Inteligente%20.png">
-
-<h2>Subsistema de Recorridos en Grupo</h2>
-
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Administracioacuten%20de%20Recorridos.jpg">
-
-<h2>Subsistema de Administración Social y Mensajería</h2>
-
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Administracioacuten%20Social.jpg">
-
-<h2>Subsistema de Gestión de Alquileres</h2>
-
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gestioacuten%20de%20Alquileres.jpg">
-
-<h2>Subsistema de Generación de Reportes</h2>
-
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gestioacuten%20de%20Reportes.png">
-
-<h2>Subsistema de Datos Maestro</h2>
-
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Datos%20Maestro.png">
-
-<h2>Subsistema de Gamification</h2>
-
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gamificacion%20Revisado.png">
