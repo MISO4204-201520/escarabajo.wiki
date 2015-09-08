@@ -53,7 +53,7 @@ Para mayor resolución de las imágenes, dar click sobre estas.
 
 <h2>Diagrama de Componentes</h2>
 
-
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Component%20Model%20Escarabajo.png" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Component%20Model%20Escarabajo.png"/img></a>
 
 
 <h2>Subsistema de Seguridad</h2>
