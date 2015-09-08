@@ -57,7 +57,7 @@ Para mayor resolución de las imágenes, dar click sobre estas.
 
 <h2><i>Diagrama de Clases</i></h2>
 
-<a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Class%20Model%20Escarabajo.png" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Class%20Model%20Escarabajo.png"/></a>
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Class%20Model%20Escarabajo.png" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Class%20Model%20Escarabajo.png"/></a>
 
 <h2><i>Diagrama de Despliegue</i></h2>
 
