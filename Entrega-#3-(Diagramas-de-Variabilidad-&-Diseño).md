@@ -55,6 +55,14 @@ Para mayor resolución de las imágenes, dar click sobre estas.
 
 <a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Component%20Model%20Escarabajo.png" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Component%20Model%20Escarabajo.png"/img></a>
 
+<h2>Diagrama de Clases</h2>
+
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Class%20Model%20Escarabajo.png" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Class%20Model%20Escarabajo.png"/img></a>
+
+<h2>Diagrama de Despliegue</h2>
+
+<a href="https://drive.google.com/file/d/0B5LsPnosUJBea2t0UXl5TUtZWmM/view?usp=sharing" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Despliegue.jpg"/img></a>
+
 
 <h2>Subsistema de Seguridad</h2>
 
@@ -542,15 +550,6 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 
 <a href="https://drive.google.com/file/d/0B0PLt7qhI1pWYTVZUS0ydTRQS0U/view?usp=sharing" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Componentes.png"/img></a>
 
-<h2>Diagrama de Clases</h2>
-
-<a href="https://drive.google.com/file/d/0B0PLt7qhI1pWdlpjSGZTODNyRlE/view?pli=1" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Clases.png"/img></a>
-
-<h2>Diagrama de Despliegue</h2>
-
-<a href="https://drive.google.com/file/d/0B5LsPnosUJBea2t0UXl5TUtZWmM/view?usp=sharing" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Despliegue.jpg"/img></a>
-
 
 <h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=53809595&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
-
 
