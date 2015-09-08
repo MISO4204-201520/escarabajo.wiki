@@ -239,7 +239,7 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
 </table>
 
 <h4>Diagrama de Caso de Uso</h4>
-<a href=""http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2002%20-%20Subsistema%20de%20Administracioacuten%20Social.jpg" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2002%20-%20Subsistema%20de%20Administracioacuten%20Social.jpg"/></a>
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2002%20-%20Subsistema%20de%20Administracioacuten%20Social.jpg" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2002%20-%20Subsistema%20de%20Administracioacuten%20Social.jpg"/></a>
 
 <h3>Subsistema de Ubicación Inteligente</h3>
 
