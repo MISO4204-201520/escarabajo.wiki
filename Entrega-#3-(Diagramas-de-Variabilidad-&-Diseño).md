@@ -545,10 +545,4 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 <h3>Diagrama de Caso de Uso</h3>
 <img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gestioacuten%20de%20Reportes.png">
 
-<h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=1661146668&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
-
-
-<a href="https://drive.google.com/file/d/0B0PLt7qhI1pWYTVZUS0ydTRQS0U/view?usp=sharing" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Componentes.png"/img></a>
-
-
 <h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=53809595&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
