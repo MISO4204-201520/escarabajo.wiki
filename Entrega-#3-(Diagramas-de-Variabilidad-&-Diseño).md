@@ -121,7 +121,7 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
   <td>8</td>
   <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
   <td>Logout (Kernel)</td>
-  <td><p>Un usuario móvil o web tiene la posibilidad de cerras su sesión en cualquiera de los productos de la línea. Así como se deben manejar time-outs y periodos de expiracion para tokens de autenticacion.</p></td>
+  <td><p>Un usuario móvil o web tiene la posibilidad de cerras su sesión en cualquiera de los productos de la línea. Así como se deben manejar time-outs y periodos de expiracion para tokens de autenticación.</p></td>
  </tr>
 <tr>
   <td>9</td>
