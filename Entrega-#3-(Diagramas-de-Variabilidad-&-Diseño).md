@@ -1,12 +1,12 @@
 Para mayor resolución de las imágenes, dar click sobre estas.
 
-<h2>Diagrama de Variabilidad</h2>
+<h2><i>Diagrama de Variabilidad</i></h2>
 
 <a href="https://goo.gl/photos/AURhQjaoq7ZtNxcX9" target="_blank"><img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/DiagramaVariabilidad3_0_zpsjb9bl8z4.png"/></a>
 
 
 
-<h2>Análisis de Variabilidad</h2>
+<h2><i>Análisis de Variabilidad</i></h2>
 
 <table>
  <tr>
@@ -51,20 +51,22 @@ Para mayor resolución de las imágenes, dar click sobre estas.
  </tr>
 </table>
 
-<h2>Diagrama de Componentes</h2>
+<h2><i>Diagrama de Componentes</i></h2>
 
-<a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Component%20Model%20Escarabajo.png" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Component%20Model%20Escarabajo.png"/img></a>
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Component%20Model%20Escarabajo.png" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Component%20Model%20Escarabajo.png"/></a>
 
-<h2>Diagrama de Clases</h2>
+<h2><i>Diagrama de Clases</i></h2>
 
-<a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Class%20Model%20Escarabajo.png" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Class%20Model%20Escarabajo.png"/img></a>
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Class%20Model%20Escarabajo.png" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Class%20Model%20Escarabajo.png"/></a>
 
-<h2>Diagrama de Despliegue</h2>
+<h2><i>Diagrama de Despliegue</i></h2>
 
-<a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Diagrama%20de%20despliegue.jpg" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Diagrama%20de%20despliegue.jpg"/img></a>
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Diagrama%20de%20despliegue.jpg" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Diagrama%20de%20despliegue.jpg"/></a>
 
 
-<h2>Subsistema de Seguridad</h2>
+<h2><i>Casos de Uso</i></h2>
+
+<h3>Subsistema de Seguridad</h3>
 
 <table>
  <tr>
@@ -140,11 +142,11 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
 </table>
 
 
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg">
+<h4>Diagrama de Caso de Uso</h4>
+<a href="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg" target="_blank"><img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg"/></a>
 
 
-<h2>Subsistema de Administración Social</h2>
+<h3>Subsistema de Administración Social</h3>
 
 <table>
  <tr>
@@ -236,10 +238,10 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
  </tr>
 </table>
 
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2002%20-%20Subsistema%20de%20Administracioacuten%20Social.jpg">
+<h4>Diagrama de Caso de Uso</h4>
+<a href=""http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2002%20-%20Subsistema%20de%20Administracioacuten%20Social.jpg" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2002%20-%20Subsistema%20de%20Administracioacuten%20Social.jpg"/></a>
 
-<h2>Subsistema de Ubicación Inteligente</h2>
+<h3>Subsistema de Ubicación Inteligente</h3>
 
 <table>
  <tr>
@@ -325,11 +327,11 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
  </tr>
 </table>
 
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2006%20-%20Subsistema%20de%20Ubicacioacuten%20Inteligente.png">
+<h4>Diagrama de Caso de Uso</h4>
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2006%20-%20Subsistema%20de%20Ubicacioacuten%20Inteligente.png"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2006%20-%20Subsistema%20de%20Ubicacioacuten%20Inteligente.png"/></a>
 
 
-<h2>Subsistema de Administración de Recorridos</h2>
+<h3>Subsistema de Administración de Recorridos</h3>
 
 <table>
  <tr>
@@ -390,10 +392,10 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
  </tr>
 </table>
 
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2007%20-%20Subsistema%20de%20Administracioacuten%20de%20recorridos.jpg">
+<h4>Diagrama de Caso de Uso</h4>
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2007%20-%20Subsistema%20de%20Administracioacuten%20de%20recorridos.jpg" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Case%2007%20-%20Subsistema%20de%20Administracioacuten%20de%20recorridos.jpg"/></a>
 
-<h2>Subsistema de Personalización de Bicicletas</h2>
+<h3>Subsistema de Personalización de Bicicletas</h3>
 
 <table>
  <tr>
@@ -445,12 +447,12 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 </table>
 
 
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Use%20Case%20-%20Personalizacioacuten%20de%20Bicicletas_zpsioleazds.jpg">
+<h4>Diagrama de Caso de Uso</h4>
+<a href="http://i844.photobucket.com/albums/ab7/MARTIN3280/Use%20Case%20-%20Personalizacioacuten%20de%20Bicicletas_zpsioleazds.jpg"><img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Use%20Case%20-%20Personalizacioacuten%20de%20Bicicletas_zpsioleazds.jpg"/></a>
 
 
 
-<h2>Subsistema de Gamification</h2>
+<h3>Subsistema de Gamification</h3>
 
 <table>
  <tr>
@@ -513,10 +515,10 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 </table>
 
 
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gamificacion%20Revisado.png">
+<h4>Diagrama de Caso de Uso</h4>
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gamificacion%20Revisado.png"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gamificacion%20Revisado.png"/></a>
 
-<h2>Subsistema de Generación de Reportes</h2>
+<h3>Subsistema de Generación de Reportes</h3>
 
 <table>
  <tr>
@@ -542,7 +544,7 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
  </tr>
 </table>
 
-<h3>Diagrama de Caso de Uso</h3>
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gestioacuten%20de%20Reportes.png">
+<h4>Diagrama de Caso de Uso</h4>
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gestioacuten%20de%20Reportes.png"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gestioacuten%20de%20Reportes.png"/></a>
 
 <h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=53809595&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
