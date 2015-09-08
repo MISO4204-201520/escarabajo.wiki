@@ -61,7 +61,7 @@ Para mayor resolución de las imágenes, dar click sobre estas.
 
 <h2><i>Diagrama de Despliegue</i></h2>
 
-<a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Diagrama%20de%20despliegue.jpg" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Diagrama%20de%20despliegue.jpg"/></a>
+<a href="http://i844.photobucket.com/albums/ab7/MARTIN3280/diagramadespliegue_zpswocaqyta.png" target="_blank"><img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/diagramadespliegue_zpswocaqyta.png"/></a>
 
 
 <h2><i>Casos de Uso</i></h2>
