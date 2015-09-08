@@ -508,39 +508,6 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 <h3>Diagrama de Caso de Uso</h3>
 <img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gamificacion%20Revisado.png">
 
-
-
-
-
-<h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=1661146668&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<a href="https://drive.google.com/file/d/0B0PLt7qhI1pWYTVZUS0ydTRQS0U/view?usp=sharing" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Componentes.png"/img></a>
-
-<h2>Diagrama de Clases</h2>
-
-<a href="https://drive.google.com/file/d/0B0PLt7qhI1pWdlpjSGZTODNyRlE/view?pli=1" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Clases.png"/img></a>
-
-
-
-
-
-
-
 <h2>Subsistema de Generación de Reportes</h2>
 
 <table>
@@ -562,15 +529,22 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
  <tr>
   <td>1</td>
   <td>Usuario móvil</td>
-  <td>Generar report (Kernel) - Registro local (Optional)</td>
+  <td>Generar reportes (Kernel) - Registro local (Optional)</td>
   <td><p>Generar un reporte que permita conocer los kilómetros recorridos, lugares visitados (lugares origen y destino), horas del día de desplazamiento, tiempo empleado, calorías quemadas, paradas realizadas y velocidad promedio para todos los recorridos realizados durante un rango de fechas elegido por el usuario.</p></td>
  </tr>
 </table>
 
-<h2>Subsistema de Generación de Reportes</h2>
-
 <h3>Diagrama de Caso de Uso</h3>
 <img src="http://i754.photobucket.com/albums/xx188/hank8617/Use%20Cases%20v3/Use%20Case%20-%20Gestioacuten%20de%20Reportes.png">
+
+<h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=1661146668&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
+
+
+<a href="https://drive.google.com/file/d/0B0PLt7qhI1pWYTVZUS0ydTRQS0U/view?usp=sharing" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Componentes.png"/img></a>
+
+<h2>Diagrama de Clases</h2>
+
+<a href="https://drive.google.com/file/d/0B0PLt7qhI1pWdlpjSGZTODNyRlE/view?pli=1" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Clases.png"/img></a>
 
 <h2>Diagrama de Despliegue</h2>
 
@@ -578,9 +552,5 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 
 
 <h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=53809595&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
-
-
-
-
 
 
