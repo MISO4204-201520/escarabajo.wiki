@@ -79,7 +79,7 @@ En específico se encarga de la seguridad a nivel de acceso(registro y login), a
   <td>1</td>
   <td>Usuario móvil o web, Proveedor de Servicios o Artículos</td>
   <td>Registro (Kernel) - Registro local (Optional)</td>
-  <td><p>Un usuario web tiene la posibilidad de registrarse en cualquiera de los productos de la línea utilizando una cuenta nueva. Se obliga a un usuario móvil a utilizar registro utilizando una red social. (no puede registro local)</p></td>
+  <td><p>Un usuario web tiene la posibilidad de registrarse en cualquiera de los productos de la línea utilizando una cuenta nueva. Todo tipo de usuarios puede conectar sus redes a la aplicación.</p></td>
  </tr>
 <tr>
   <td>2</td>
