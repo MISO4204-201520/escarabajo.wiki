@@ -11,11 +11,11 @@ Para mayor resolución de las imágenes, dar click sobre estas.
 <table>
  <tr>
   <td>Número de Características</td>
-  <td>92</td>
+  <td>31</td>
  </tr>
  <tr>
   <td>Número de Características Concretas</td>
-  <td>91</td>
+  <td>30</td>
  </tr>
  <tr>
   <td>Número de Características Abstractas</td>
@@ -23,31 +23,31 @@ Para mayor resolución de las imágenes, dar click sobre estas.
  </tr>
  <tr>
   <td>Número de Características Ramas</td>
-  <td>27</td>
+  <td>12</td>
  </tr>
  <tr>
   <td>Número de Características Hojas</td>
-  <td>65</td>
+  <td>19</td>
  </tr>
  <tr>
   <td>Número de Restricciones</td>
-  <td>11</td>
+  <td>6</td>
  </tr>
  <tr>
   <td>Número de Características en las Restricciones</td>
-  <td>17</td>
+  <td>11</td>
  </tr>
  <tr>
   <td>Número Relativo de Características en las Restricciones</td>
-  <td>0,184</td>
+  <td>0,354</td>
  </tr>
  <tr>
   <td>Número de Configuraciones</td>
-  <td>177.120</td>
+  <td>318</td>
  </tr>
  <tr>
   <td>Factor de Variabilidad</td>
-  <td>4,800847E-15</td>
+  <td>6,065368E-4</td>
  </tr>
 </table>
 
