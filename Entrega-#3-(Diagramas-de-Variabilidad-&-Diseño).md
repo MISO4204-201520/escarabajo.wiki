@@ -61,7 +61,7 @@ Para mayor resolución de las imágenes, dar click sobre estas.
 
 <h2>Diagrama de Despliegue</h2>
 
-<a href="https://drive.google.com/file/d/0B5LsPnosUJBea2t0UXl5TUtZWmM/view?usp=sharing" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Despliegue.jpg"/img></a>
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Diagrama%20de%20despliegue.jpg" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20Diseno%20v2/Diagrama%20de%20despliegue.jpg"/img></a>
 
 
 <h2>Subsistema de Seguridad</h2>
@@ -552,4 +552,3 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 
 
 <h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=53809595&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
-
