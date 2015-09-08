@@ -440,7 +440,94 @@ Lo anterior con el fin de que otros usuarios lo conozcan y puedan participar. El
 <h3>Diagrama de Caso de Uso</h3>
 <img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Use%20Case%20-%20Personalizacioacuten%20de%20Bicicletas_zpsioleazds.jpg">
 
+
+
+<h2>Subsistema de Gamification</h2>
+
+<table>
+ <tr>
+   <td colspan="4"><b>Descripción del Subsistema</b></td>
+ </tr>
+ <tr>
+  <td colspan="4"><p align="justify">Este subsistema permite que el usuario complemente la actividad del ciclismo, haciendo que cada recorrido sea un juego en el que se recompensa con puntos de acuerdo a las métricas obtenidas en: velocidad, tiempo recorrido, calorías quemadas, entre otros, permitiendo alcanzar logros o retos, con lo que se consigue descuentos o premios. Teniendo en cuenta que el usuario puede pertenecer a un grupo o varios grupos de amigos, se tiene un escalafón de logros obtenidos por cada miembro con el fin de motivar a los usuarios e incentivar en el alcance de los logros.				  </p></td>
+ </tr>
+ <tr>
+   <td colspan="4"><b>Casos de Uso</b></td>
+ </tr> 
+ <tr>
+  <td>#</td>
+  <td width="20%">Actor</td>
+  <td width="25%">Nombre</td>
+  <td width="55%">Descripción</td>
+ </tr>
+ <tr>
+  <td>1</td>
+  <td>Administrator</td>
+  <td>Parametrización de retos(Kernel)</td>
+  <td><p>El administrador del sistema parametriza un conjunto de retos utilizando formulas sobre las métricas que toma/calcula el sistema.</p></td>
+ </tr>
+<tr>
+  <td>2</td>
+  <td>Sistema ( evento fin de viaje, tarea programada)</td>
+  <td>Comparación metricas (Kernel)</td>
+  <td><p>Tras finalizado un recorrido, el sistema compara las métricas del usuario contra los logros o retos parametrizados y evalúa el cumplimiento de uno o más retos por parte del usuario.</p></td>
+ </tr>
+<tr>
+  <td>3</td>
+  <td>Sistema ( evento fin de viaje, tarea programada)</td>
+  <td>Comparación metricas (Kernel)</td>
+  <td><p>El sistema compara los retos alcanzado por el usuario con el de su grupo de amigos y los presenta de forma ordenada</p></td>
+ </tr>
+<tr>
+  <td>4</td>
+  <td>Sistema ( evento fin de viaje, tarea programada)</td>
+  <td>Puntuación retos (Kernel)</td>
+  <td><p>Adicional a la satisfacción del cumplimiento del reto, el sistema puede asociarle a cada reto un conjunto de puntos que acumulados corresponden a recompensas (descuentos, boletas, bonos, etc.)</p></td>
+ </tr>
+<tr>
+  <td>5</td>
+  <td>Sistema ( evento fin de viaje, tarea programada)</td>
+  <td>Notificación de retos (Kernel) - Validar credenciales (autenticación) (Kernel) - Autenticar usando red social (Kernel)</td>
+  <td><p>El sistema notifica al usuario los retos alcanzados una vez evaluado el cumplimiento del reto.</p></td>
+ </tr>
+<tr>
+  <td>6</td>
+  <td>Usuario móvil</td>
+  <td>Consultar retos(Kernel)</td>
+  <td><p>Un usuario debe poder consultar los retos alcanzados o por alcanzar en el sistema.</p></td>
+ </tr>
+<tr>
+  <td>7</td>
+  <td>Usuario móvil</td>
+  <td>Cambio de puntos(Kernel)</td>
+  <td><p>De implementarse el caso de "recompensar a usuario por alcanzar reto", un usuario puede hacer efectivas sus recompensas cambiando puntos por la recompensa, ( ya se virtual o física).</p></td>
+ </tr>
+</table>
+
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="http://i844.photobucket.com/albums/ab7/MARTIN3280/Subsistema%20de%20Seguridad%20_zpsrf60iv5f.jpg">
+
+
+
+
+
+
+
+
+
+
+
+
 <h2><a href="https://docs.google.com/spreadsheets/d/1td20cNXDJB8wUVTCfeQihj4COliWPzPlcs0gSoXW1qA/pubhtml?gid=1661146668&single=true" target="_blank">Matriz de Subsistemas vs Segmentos de Clientes</a></h2>
+
+
+
+
+
+
+
+
 
 
 
