@@ -4,6 +4,8 @@
 
 1.1. [[Integrantes]]
 
+1.2. [[Estrella de Mar]]
+
 **2. Planeación**
 
 2.1. [[Modelo de Negocio]]
