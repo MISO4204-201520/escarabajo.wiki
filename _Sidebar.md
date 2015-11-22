@@ -22,6 +22,8 @@
 
 3.3. [[Diagrama de Despliegue]]
 
+3.4. [[Diagrama de Variabilidad]]
+
 **4. Entregas**
 
 4.1. [[Entrega #1 (Canvas & Presentación)]]
