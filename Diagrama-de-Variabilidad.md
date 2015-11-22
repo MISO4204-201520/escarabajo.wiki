@@ -1,0 +1,1 @@
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20de%20Diseno%20v6/Diagrama%20variabilidad.png" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20de%20Diseno%20v6/Diagrama%20variabilidad.png"/></a>
