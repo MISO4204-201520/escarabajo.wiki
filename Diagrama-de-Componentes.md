@@ -1,1 +1,1 @@
-<img src="http://i754.photobucket.com/albums/xx188/hank8617/Escarabajo%20-%20Diagrama%20de%20Componentes.png"/img>
+<a href="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20de%20Diseno%20v6/Diagrama%20Component%20Model%20Escarabajo.jpg" target="_blank"><img src="http://i754.photobucket.com/albums/xx188/hank8617/Diagramas%20de%20Diseno%20v6/Diagrama%20Component%20Model%20Escarabajo.jpg"/></a>
