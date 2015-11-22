@@ -1,5 +1,3 @@
-<h1><b> Estrella de Mar </b></h1>
-
 <table>
  <tr>
   <td colspan="2"><p align="center"><b>COMENZAR A HACER</b></p></td>
