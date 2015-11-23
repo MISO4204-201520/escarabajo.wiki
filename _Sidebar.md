@@ -24,7 +24,7 @@
 
 3.4. [[Diagrama de Variabilidad]]
 
-3.5. [[Implementación de Variabilidad]]
+3.5. [[Variabilidad Implementada]]
 
 **4. Entregas**
 
