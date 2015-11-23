@@ -24,6 +24,8 @@
 
 3.4. [[Diagrama de Variabilidad]]
 
+3.5. [[Implementación de Variabilidad]]
+
 **4. Entregas**
 
 4.1. [[Entrega #1 (Canvas & Presentación)]]
